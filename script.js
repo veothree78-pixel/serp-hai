@@ -133,22 +133,43 @@ document.addEventListener('DOMContentLoaded', () => {
     const searchLogo = document.getElementById('intro-logo');
     const searchBox = document.getElementById('intro-box');
 
-    const textToType = "Khám Phá Portfolio - Đỗ Văn Hải";
+    const textToType = "Đỗ Văn Hải";
+    const suggestionsData = [
+        "Đỗ Văn Hải SEO Specialist",
+        "Đỗ Văn Hải Portfolio",
+        "Đỗ Văn Hải kinh nghiệm thực chiến",
+        "Đỗ Văn Hải dự án thành công",
+        "Đỗ Văn Hải Movesync"
+    ];
+    
     let typeIndex = 0;
-
+    const suggestionsEl = document.getElementById('intro-suggestions');
+    
     function typeWriter() {
         if (typeIndex < textToType.length) {
             introTyper.textContent += textToType.charAt(typeIndex);
             typeIndex++;
+            
+            // Show suggestions after 3 characters
+            if (typeIndex >= 3) {
+                renderSuggestions(introTyper.textContent);
+                searchBox.classList.add('expanded');
+                suggestionsEl.style.display = 'block';
+            }
+            
             setTimeout(typeWriter, 80);
         } else {
             // Blink cursor & wait 400ms before fake enter
             setTimeout(() => {
                 searchBox.classList.add('pulse-anim');
                 document.getElementById('intro-cursor').style.display = 'none';
-
+                
                 // Animate box and logo away
                 setTimeout(() => {
+                    // Hide suggestions before transition
+                    suggestionsEl.style.display = 'none';
+                    searchBox.classList.remove('expanded');
+                    
                     introScreen.classList.add('slide-up-fade');
 
                     setTimeout(() => {
@@ -160,7 +181,21 @@ document.addEventListener('DOMContentLoaded', () => {
             }, 400);
         }
     }
-
+    
+    function renderSuggestions(currentText) {
+        suggestionsEl.innerHTML = suggestionsData.map(s => {
+            const display = s.replace(currentText, `<b>${currentText}</b>`);
+            return `
+                <div class="suggestion-item">
+                    <svg class="suggestion-icon" viewBox="0 0 24 24" width="16" height="16">
+                        <path fill="#9aa0a6" d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" />
+                    </svg>
+                    <div class="suggestion-text">${display}</div>
+                </div>
+            `;
+        }).join('');
+    }
+    
     setTimeout(typeWriter, 300); // Initial delay
 
     function triggerSerpStaggeredFade() {
