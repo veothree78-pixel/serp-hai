@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đỗ Văn Hải - Google Search</title>
+    <link rel="icon" href="https://www.google.com/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- PHẦN 1: INTRO ANIMATION -->
+    <div id="intro-screen">
+        <div class="intro-google-logo" id="intro-logo">
+            <span class="c-blue">G</span><span class="c-red">o</span><span class="c-yellow">o</span><span
+                class="c-blue">g</span><span class="c-green">l</span><span class="c-red">e</span>
+        </div>
+        <div class="intro-search-box" id="intro-box">
+            <svg class="search-icon" viewBox="0 0 24 24" width="20" height="20">
+                <path fill="#9aa0a6"
+                    d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" />
+            </svg>
+            <div id="intro-typer" class="intro-typer"></div><span class="cursor" id="intro-cursor">|</span>
+        </div>
+    </div>
+
+    <!-- PHẦN 2 & 3 & 4: SERP SCREEN -->
+    <div id="serp-screen" style="display: none;">
+        <header class="serp-header">
+            <div class="serp-logo" onclick="location.reload()">
+                <span class="c-blue">G</span><span class="c-red">o</span><span class="c-yellow">o</span><span
+                    class="c-blue">g</span><span class="c-green">l</span><span class="c-red">e</span>
+            </div>
+            <div class="serp-search-box">
+                <input type="text" value="Đỗ Văn Hải - SEO & Digital Marketing" readonly>
+                <svg class="search-icon clear-icon" viewBox="0 0 24 24" width="20" height="20">
+                    <path fill="#70757a"
+                        d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41z" />
+                </svg>
+                <div class="divider"></div>
+                <svg class="search-action" viewBox="0 0 24 24" width="20" height="20">
+                    <path fill="#4285f4"
+                        d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" />
+                </svg>
+            </div>
+        </header>
+
+        <div class="serp-navbar-wrap">
+            <div class="serp-tabs">
+                <div class="tab active">Tất cả</div>
+                <div class="tab">Kinh nghiệm</div>
+                <div class="tab">Dự án</div>
+                <div class="tab">Kỹ năng</div>
+                <div class="tab">Liên hệ</div>
+            </div>
+        </div>
+
+        <main class="serp-main">
+            <!-- Cột trái -->
+            <div class="serp-left">
+                <div class="serp-meta">Khoảng 4 kết quả thật (0.001 giây)</div>
+                <!-- Stats bar -->
+                <div class="stats-bar">
+                    <div class="stat-item">
+                        <div class="stat-val">2+</div>
+                        <div class="stat-lbl">Năm kinh nghiệm</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-val">1.5K</div>
+                        <div class="stat-lbl">Organic traffic đỉnh</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-val">300M</div>
+                        <div class="stat-lbl">Doanh thu tạo ra</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-val">77</div>
+                        <div class="stat-lbl">Bài SEO onpage</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-val">17K</div>
+                        <div class="stat-lbl">Đ/tin nhắn Ads</div>
+                    </div>
+                </div>
+
+                <div class="result-divider">Kinh nghiệm làm việc</div>
+                <div id="results-container">
+                    <!-- JS sẽ render các project blocks vào đây -->
+                </div>
+            </div>
+
+            <!-- Cột phải (Knowledge Panel) -->
+            <div class="serp-right">
+                <div class="kp-container sticky" id="kp-display">
+                    <div class="kp-compact-body">
+                        <div class="kp-avatar-box">
+                            <img src="assets/Ảnh avatar/avatar.png" alt="Đỗ Văn Hải" class="kp-avatar">
+                            <div>
+                                <h2 class="kp-name">Đỗ Văn Hải</h2>
+                                <div class="kp-subtitle">SEO Specialist · Digital Marketer</div>
+                            </div>
+                        </div>
+                        <div class="kp-bio">
+                            "Sinh ra ở Đồng Nai, lớn lên cùng Google Analytics. 2+ năm thực chiến - đo bằng traffic
+                            thật, chuyển đổi thật và doanh thu thật."
+                        </div>
+                        <div class="kp-line-divider"></div>
+                        <div class="kp-info-row"><span class="kp-info-label">Năm sinh:</span><span
+                                class="kp-info-val">2003</span></div>
+                        <div class="kp-info-row"><span class="kp-info-label">Địa chỉ:</span><span
+                                class="kp-info-val">Bình Tân, Hồ Chí Minh</span></div>
+                        <div class="kp-info-row"><span class="kp-info-label">Email:</span><a
+                                href="mailto:dohai12711@gmail.com" class="kp-link">dohai12711@gmail.com</a></div>
+                        <div class="kp-info-row"><span class="kp-info-label">Điện thoại:</span><span
+                                class="kp-info-val">+84 968 819 344</span></div>
+                        <div class="kp-info-row"><span class="kp-info-label">Học vấn:</span><span
+                                class="kp-info-val">FPT Polytechnic - Digital Marketing</span></div>
+                        <div class="kp-btn-group">
+                            <button class="btn-blue w-100" id="btn-kp-expand">Xem hồ sơ đầy đủ</button>
+                            <a href="tel:0968819344" class="btn-outline w-100 text-center block">Liên hệ ngay</a>
+                        </div>
+                        <div class="kp-hint">Nhấn để xem chi tiết →</div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- KNOWLEDGE PANEL OVERLAY EXPAND -->
+    <div id="kp-modal-wrapper" style="display: none;">
+        <div id="kp-overlay-backdrop" class="kp-overlay-backdrop"></div>
+        <div id="kp-expanded-panel" class="kp-expanded-panel">
+            <button id="kp-close-btn" class="close-btn-abs light">✕</button>
+            <div class="kp-hero-banner">
+                <!-- REPLACE_AVATAR_URL -->
+                <img src="assets/Ảnh avatar/avatar.png" alt="Đỗ Văn Hải" class="kp-huge-avatar">
+                <h2 class="kp-exp-name">Đỗ Văn Hải</h2>
+                <p class="kp-exp-role">SEO Specialist · Digital Marketer · 2003</p>
+            </div>
+
+            <div class="kp-exp-body">
+                <div class="kp-exp-quote">
+                    "Sinh ra ở Đồng Nai, tôi không có mentor, không có network sẵn. Tôi học SEO từ data thật, thất bại
+                    thật và kết quả thật."
+                </div>
+
+                <div class="kp-exp-stats-grid">
+                    <div class="kp-stat-box">
+                        <div class="kp-stat-val">2+ năm</div>
+                        <div class="kp-stat-lbl">Kinh nghiệm</div>
+                    </div>
+                    <div class="kp-stat-box">
+                        <div class="kp-stat-val">300M</div>
+                        <div class="kp-stat-lbl">Doanh thu</div>
+                    </div>
+                    <div class="kp-stat-box">
+                        <div class="kp-stat-val">1.5K</div>
+                        <div class="kp-stat-lbl">Traffic đỉnh</div>
+                    </div>
+                    <div class="kp-stat-box">
+                        <div class="kp-stat-val">10/77</div>
+                        <div class="kp-stat-lbl">Bài top 10</div>
+                    </div>
+                </div>
+
+                <div class="kp-divider"></div>
+
+                <div class="kp-skills-block">
+                    <div class="kp-label-small">Kỹ năng cứng</div>
+                    <div class="kp-tag-list">
+                        <span class="tag tag-blue">SEO Onpage</span>
+                        <span class="tag tag-blue">Technical SEO</span>
+                        <span class="tag tag-blue">Silo Structure</span>
+                        <span class="tag tag-blue">Pillar/Cluster</span>
+                        <span class="tag tag-blue">GA4 & GSC</span>
+                        <span class="tag tag-blue">Google Ads</span>
+                        <span class="tag tag-blue">Facebook Ads</span>
+                        <span class="tag tag-blue">HTML/CSS</span>
+                        <span class="tag tag-blue">Entity SEO</span>
+                    </div>
+                </div>
+
+                <div class="kp-skills-block">
+                    <div class="kp-label-small">Kỹ năng mềm</div>
+                    <div class="kp-tag-list">
+                        <span class="tag tag-green">Tư duy hệ thống</span>
+                        <span class="tag tag-green">Làm việc độc lập</span>
+                        <span class="tag tag-green">Data-driven</span>
+                        <span class="tag tag-green">Nhìn vào kết quả</span>
+                        <span class="tag tag-green">Tư duy liên kết</span>
+                    </div>
+                </div>
+
+                <div class="kp-divider"></div>
+
+                <div class="kp-contact-grid">
+                    <div class="kp-contact-item"><span class="lbl-grey">Email:</span> dohai12711@gmail.com</div>
+                    <div class="kp-contact-item"><span class="lbl-grey">SĐT:</span> +84 968 819 344</div>
+                    <div class="kp-contact-item"><span class="lbl-grey">Địa chỉ:</span> Bình Tân, HCM</div>
+                    <div class="kp-contact-item"><span class="lbl-grey">Học vấn:</span> FPT Polytechnic</div>
+                </div>
+
+                <div class="kp-exp-actions">
+                    <button class="btn-blue w-100" id="btn-kp-rec">Tuyển dụng ngay</button>
+                    <button class="btn-gray w-100" id="btn-kp-close-panel">Đóng lại</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PHẦN 5: CASE STUDY FULLSCREEN -->
+    <div id="case-study-screen" style="display: none;">
+        <div class="cs-wrapper">
+            <div class="cs-back" id="cs-back-btn">← Quay lại kết quả tìm kiếm</div>
+
+            <div class="cs-hero" id="cs-hero">
+                <div class="cs-company" id="cs-company"></div>
+                <h1 class="cs-title" id="cs-title"></h1>
+                <div class="cs-time" id="cs-time"></div>
+            </div>
+
+            <div class="cs-story" id="cs-story"></div>
+
+            <div class="cs-metrics-grid" id="cs-metrics"></div>
+
+            <div class="cs-section mt-32">
+                <div class="cs-section-label">Những gì tôi đã làm</div>
+                <ul class="cs-todo-list" id="cs-actions"></ul>
+            </div>
+
+            <div class="cs-section mt-32">
+                <div class="cs-section-label">Bằng chứng thực tế</div>
+                <div class="cs-gallery-grid" id="cs-gallery"></div>
+            </div>
+
+            <div class="cs-section mt-32">
+                <div class="cs-section-label">Công cụ & kỹ năng</div>
+                <div class="tag-list mt-8" id="cs-tools"></div>
+            </div>
+
+            <div class="cs-cta-container">
+                <button class="btn-blue cs-cta-btn"
+                    onclick="document.getElementById('cs-back-btn').click(); document.getElementById('btn-kp-expand').click();">Tuyển
+                    dụng tôi cho dự án tương tự →</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- LIGHTBOX OVERLAY -->
+    <div id="lightbox-overlay" style="display:none; position:fixed; top:0; left:0;
+      width:100vw; height:100vh; z-index:9999; background:rgba(0,0,0,0.88);
+      align-items:center; justify-content:center; flex-direction:column;">
+        <span onclick="closeLightbox()" style="position:absolute; top:16px; right:20px;
+        color:white; font-size:28px; cursor:pointer; line-height:1;">✕</span>
+        <img id="lightbox-img" src="" style="max-width:90vw; max-height:80vh; object-fit:contain; border-radius:6px;" />
+        <div class="lb-caption" style="color:rgba(255,255,255,0.7); font-size:12px; margin-top:10px;"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
