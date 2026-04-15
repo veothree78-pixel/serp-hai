@@ -12,7 +12,7 @@ const projects = {
             { label: 'GA4 & GSC', type: 'blue' }
         ],
         hero: { company: 'Movesync', role: 'SEO Specialist', time: '06/2025 – Nay' },
-        story: 'Không phải ai cũng được giao giữ 1.3 triệu Active Users/tháng. Bối cảnh lúc đó là sự cạnh tranh gay gắt và technical issue có thể kéo sập traffic bất cứ lúc nào. Tôi bắt tay vào audit kỹ thuật, giải quyết hàng loạt lỗi legacy trước khi đẩy nội dung. Tôi làm điều đó bằng cách triển khai 500+ bài chuẩn SEO, nhưng quan trọng nhất là xây Topic Cluster từ data Google Ads thật thay vì công cụ chung chung. Bài học: Ở quy mô lớn, Technical và Data-driven quyết định sinh tử, content chỉ là lớp áo.',
+        story: 'Tham gia vận hành hệ thống 1.3 triệu Active Users/tháng, mình nhận ra làm dự án lớn là bài toán của làm việc nhóm. Thời điểm đó, rủi ro lớn nhất là các lỗi kỹ thuật cũ (legacy) có thể kéo sập traffic bất cứ lúc nào. Thay vì hối thúc đẩy bài, mình chịu trách nhiệm Audit toàn diện phần Technical và ngồi lại với team Dev để xử lý triệt để nền tảng trước. Khi web đã "khỏe", mình mới lên bộ Topic Cluster dựa trên số liệu Google Ads thật để team Content tự tin viết 500+ bài chuẩn SEO. Trải nghiệm này dạy cho mình rằng: Content là lớp áo, nhưng Technical, Data và Teamwork mới là bộ khung giữ cho dự án đứng vững.',
         metrics: [
             { val: '1.3M', lbl: 'Active Users/tháng' },
             { val: '500+', lbl: 'Bài SEO triển khai' },
@@ -20,7 +20,7 @@ const projects = {
         ],
         actions: [
             'Audit toàn diện cấu trúc kỹ thuật website chặn spam score.',
-            'Lên outline và quản lý đội content sản xuất 500+ bài viết.',
+            'Lên outline và quản lý content sản xuất 500+ bài viết.',
             'Sử dụng data thực tế từ chiến dịch Search Ads để xây dựng cấu trúc Topic Cluster sát intent người dùng nhất.'
         ],
         gallery: [
@@ -90,7 +90,7 @@ const projects = {
             { url: 'assets/xomgiadung/facebook-xomgiadung.png', caption: 'Quản lý Fanpage và hệ thống quảng cáo Facebook' },
             { url: 'assets/xomgiadung/xomgiadung_profile.png', caption: 'Giao diện Profile TikTok 6K Followers' }
         ],
-        tools: ['Shopify/Woo', 'TikTok Seller', 'Ads Manager']
+        tools: ['Woo', 'TikTok Seller', 'Ads Manager']
     },
     suamayingiare: {
         id: 'suamayingiare',
@@ -141,35 +141,35 @@ document.addEventListener('DOMContentLoaded', () => {
         "Đỗ Văn Hải dự án thành công",
         "Đỗ Văn Hải Movesync"
     ];
-    
+
     let typeIndex = 0;
     const suggestionsEl = document.getElementById('intro-suggestions');
-    
+
     function typeWriter() {
         if (typeIndex < textToType.length) {
             introTyper.textContent += textToType.charAt(typeIndex);
             typeIndex++;
-            
+
             // Show suggestions after 3 characters
             if (typeIndex >= 3) {
                 renderSuggestions(introTyper.textContent);
                 searchBox.classList.add('expanded');
                 suggestionsEl.style.display = 'block';
             }
-            
+
             setTimeout(typeWriter, 80);
         } else {
             // Blink cursor & wait 400ms before fake enter
             setTimeout(() => {
                 searchBox.classList.add('pulse-anim');
                 document.getElementById('intro-cursor').style.display = 'none';
-                
+
                 // Animate box and logo away
                 setTimeout(() => {
                     // Hide suggestions before transition
                     suggestionsEl.style.display = 'none';
                     searchBox.classList.remove('expanded');
-                    
+
                     introScreen.classList.add('slide-up-fade');
 
                     setTimeout(() => {
@@ -181,7 +181,7 @@ document.addEventListener('DOMContentLoaded', () => {
             }, 400);
         }
     }
-    
+
     function renderSuggestions(currentText) {
         suggestionsEl.innerHTML = suggestionsData.map(s => {
             const display = s.replace(currentText, `<b>${currentText}</b>`);
@@ -195,7 +195,7 @@ document.addEventListener('DOMContentLoaded', () => {
             `;
         }).join('');
     }
-    
+
     setTimeout(typeWriter, 300); // Initial delay
 
     function triggerSerpStaggeredFade() {
