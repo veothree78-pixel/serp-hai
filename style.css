@@ -161,21 +161,32 @@ svg { vertical-align: middle; }
     align-items: center;
     gap: 4px;
     margin-left: auto;
-    padding: 4px 10px;
+    padding: 4px 8px;
     border: 1px solid #dadce0;
-    border-radius: 18px;
+    border-radius: 20px;
     background: #ffffff;
     font-size: 13px;
     line-height: 1;
     flex-shrink: 0;
 }
 .lang-btn {
-    padding: 4px 6px;
-    border-radius: 12px;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 4px 8px;
+    border-radius: 14px;
     font-size: 13px;
     font-weight: 500;
     color: #5f6368;
     transition: color 0.15s ease, background-color 0.15s ease;
+}
+.lang-flag {
+    width: 18px;
+    height: 12px;
+    border-radius: 2px;
+    display: block;
+    flex-shrink: 0;
+    box-shadow: 0 0 0 0.5px rgba(0, 0, 0, 0.14);
 }
 .lang-btn:hover {
     color: #202124;

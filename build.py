@@ -89,6 +89,24 @@ def build_i18n_js(data: dict) -> str:
 """
 
 
+VI_FLAG_SVG = (
+    '<svg class="lang-flag" viewBox="0 0 24 16" width="18" height="12" aria-hidden="true">'
+    '<rect width="24" height="16" fill="#da251d"/>'
+    '<polygon points="12,3.2 13.4,7.4 17.8,7.4 14.2,10 15.6,14.2 12,11.6 8.4,14.2 9.8,10 6.2,7.4 10.6,7.4" fill="#ffcd00"/>'
+    '</svg>'
+)
+
+EN_FLAG_SVG = (
+    '<svg class="lang-flag" viewBox="0 0 24 16" width="18" height="12" aria-hidden="true">'
+    '<rect width="24" height="16" fill="#012169"/>'
+    '<path d="M0,0 L24,16 M24,0 L0,16" stroke="#ffffff" stroke-width="3.2"/>'
+    '<path d="M0,0 L24,16 M24,0 L0,16" stroke="#c8102e" stroke-width="1.5"/>'
+    '<path d="M12,0 V16 M0,8 H24" stroke="#ffffff" stroke-width="5.2"/>'
+    '<path d="M12,0 V16 M0,8 H24" stroke="#c8102e" stroke-width="3"/>'
+    '</svg>'
+)
+
+
 def build_lang_switcher(lang: str, aria_label: str) -> str:
     vi_active = " active" if lang == "vi" else ""
     en_active = " active" if lang == "en" else ""
@@ -96,9 +114,9 @@ def build_lang_switcher(lang: str, aria_label: str) -> str:
     en_pressed = "true" if lang == "en" else "false"
     return (
         f'<div class="lang-switcher" role="group" aria-label="{esc(aria_label)}">\n'
-        f'                <button type="button" class="lang-btn{vi_active}" data-lang="vi" aria-pressed="{vi_pressed}">VI</button>\n'
+        f'                <button type="button" class="lang-btn{vi_active}" data-lang="vi" aria-pressed="{vi_pressed}">{VI_FLAG_SVG}<span>VI</span></button>\n'
         f'                <span class="lang-sep" aria-hidden="true">|</span>\n'
-        f'                <button type="button" class="lang-btn{en_active}" data-lang="en" aria-pressed="{en_pressed}">EN</button>\n'
+        f'                <button type="button" class="lang-btn{en_active}" data-lang="en" aria-pressed="{en_pressed}">{EN_FLAG_SVG}<span>EN</span></button>\n'
         f'            </div>'
     )
 
