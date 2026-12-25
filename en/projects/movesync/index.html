@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movesync — SEO Specialist | Case Study | Đỗ Văn Hải - SEO Specialist</title>
+    <meta name="description" content="Worked with the SEO team to optimize a large website serving 1.3M monthly active users. Researched keywords, built topic clusters, published 500+ SEO articles, audited technical issues, and monitored search performance.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://dovanhai.vercel.app/en/projects/movesync">
+    <link rel="alternate" hreflang="vi" href="https://dovanhai.vercel.app/vi/projects/movesync">
+    <link rel="alternate" hreflang="en" href="https://dovanhai.vercel.app/en/projects/movesync">
+    <link rel="alternate" hreflang="x-default" href="https://dovanhai.vercel.app/en/projects/movesync">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Movesync — SEO Specialist | Case Study | Đỗ Văn Hải - SEO Specialist">
+    <meta property="og:description" content="Worked with the SEO team to optimize a large website serving 1.3M monthly active users. Researched keywords, built topic clusters, published 500+ SEO articles, audited technical issues, and monitored search performance.">
+    <meta property="og:url" content="https://dovanhai.vercel.app/en/projects/movesync">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:image" content="https://dovanhai.vercel.app/assets/%E1%BA%A2nh%20avatar/avatar.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Movesync — SEO Specialist | Case Study | Đỗ Văn Hải - SEO Specialist">
+    <meta name="twitter:description" content="Worked with the SEO team to optimize a large website serving 1.3M monthly active users. Researched keywords, built topic clusters, published 500+ SEO articles, audited technical issues, and monitored search performance.">
+    <link rel="icon" href="https://www.google.com/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+    <!-- PHẦN 1: INTRO ANIMATION -->
+    <div id="intro-screen" style="display: none;">
+        <div class="intro-google-logo" id="intro-logo">
+            <span class="c-blue">G</span><span class="c-red">o</span><span class="c-yellow">o</span><span
+                class="c-blue">g</span><span class="c-green">l</span><span class="c-red">e</span>
+        </div>
+        <div class="intro-search-box-wrap">
+            <div class="intro-search-box" id="intro-box">
+                <svg class="search-icon" viewBox="0 0 24 24" width="20" height="20">
+                    <path fill="#9aa0a6"
+                        d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" />
+                </svg>
+                <div id="intro-typer" class="intro-typer"></div><span class="cursor" id="intro-cursor">|</span>
+
+                <!-- AUTOCOMPLETE SUGGESTIONS -->
+                <div id="intro-suggestions" class="intro-suggestions"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PHẦN 2 & 3 & 4: SERP SCREEN -->
+    <div id="serp-screen" style="display: none;">
+        <header class="serp-header">
+            <div class="serp-logo" id="serp-logo">
+                <span class="c-blue">G</span><span class="c-red">o</span><span class="c-yellow">o</span><span
+                    class="c-blue">g</span><span class="c-green">l</span><span class="c-red">e</span>
+            </div>
+            <div class="serp-search-box">
+                <input id="serp-search-input" type="text" value="Đỗ Văn Hải - SEO Specialist · Technical SEO · AI &amp; Automation" readonly>
+                <svg class="search-icon clear-icon" viewBox="0 0 24 24" width="20" height="20">
+                    <path fill="#70757a"
+                        d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41z" />
+                </svg>
+                <div class="divider"></div>
+                <svg class="search-action" viewBox="0 0 24 24" width="20" height="20">
+                    <path fill="#4285f4"
+                        d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" />
+                </svg>
+            </div>
+            <div class="lang-switcher" role="group" aria-label="Switch language">
+                <button type="button" class="lang-btn" data-lang="vi" aria-pressed="false">VI</button>
+                <span class="lang-sep" aria-hidden="true">|</span>
+                <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+            </div>
+        </header>
+
+        <div class="serp-navbar-wrap">
+            <div class="serp-tabs" id="serp-tabs">
+                <div class="tab active" role="tab" tabindex="0" data-tab="all" aria-selected="true">All</div>
+                <div class="tab" role="tab" tabindex="0" data-tab="experience" aria-selected="false">Experience</div>
+                <div class="tab" role="tab" tabindex="0" data-tab="projects" aria-selected="false">Projects</div>
+                <div class="tab" role="tab" tabindex="0" data-tab="skills" aria-selected="false">Skills</div>
+                <div class="tab" role="tab" tabindex="0" data-tab="contact" aria-selected="false">Contact</div>
+            </div>
+        </div>
+
+        <main class="serp-main">
+            <!-- Cột trái -->
+            <div class="serp-left">
+                <div class="serp-meta" id="serp-meta">About 5 real results (0.001 seconds)</div>
+                <!-- Stats bar -->
+                <div class="stats-bar" id="stats-bar">
+                    <div class="stat-item">
+                        <div class="stat-val">3+</div>
+                        <div class="stat-lbl">Years Experience</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-val">2+</div>
+                        <div class="stat-lbl">Years in SEO</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-val">2,877</div>
+                        <div class="stat-lbl">Monthly Sessions</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-val">500+</div>
+                        <div class="stat-lbl">SEO Articles</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-val">300M</div>
+                        <div class="stat-lbl">VND Revenue</div>
+                    </div>
+                </div>
+
+                <div class="result-divider" id="result-divider">Work Experience</div>
+                <div id="results-container">
+                    <div class="result-item" data-project-id="hapa" onclick="openCaseStudy('hapa')">
+                        <div class="result-header">
+                            <div class="result-favicon" style="background-color: #137333">H</div>
+                            <div class="result-domain">hapa.vn › seo-specialist</div>
+                        </div>
+                        <h3 class="result-title">SEO Specialist (Remote) - HAPA.vn (Apr 2026 – Dec 2026)</h3>
+                        <div class="result-snippet">&quot;Managed SEO independently from planning to implementation. Audited the website and resolved duplicate content across about 200 URLs, optimized 150+ product pages and 60 category pages, and built an AI-assisted writing and automated SEO reporting workflow.&quot;</div>
+                        <div class="result-tags"><span class="tag tag-blue">Technical SEO</span><span class="tag tag-green">~200 Duplicate URLs Fixed</span><span class="tag tag-green">150+ Products &amp; 60 Categories</span><span class="tag tag-orange">AI &amp; Automation</span></div>
+                    </div>
+                    <div class="result-item" data-project-id="suamayingiare" onclick="openCaseStudy('suamayingiare')">
+                        <div class="result-header">
+                            <div class="result-favicon" style="background-color: transparent"><img src="/assets/suamayingiare/logo-suamayingiare.png" alt="Suamayingiare.com" style="width:100%; height:100%; border-radius:50%; object-fit:cover;"></div>
+                            <div class="result-domain">suamayingiare.com › seo-case-study</div>
+                        </div>
+                        <h3 class="result-title">Freelance SEO Specialist - Suamayingiare.com (Jun 2025 – Oct 2026)</h3>
+                        <div class="result-snippet">&quot;Took ownership of SEO strategy in March 2026, prioritizing local service pages to attract customer inquiries before expanding traffic. Published 200+ intent-based articles; in October 2026, GA4 recorded 2,877 sessions and 152 clicks on phone and Zalo buttons.&quot;</div>
+                        <div class="result-tags"><span class="tag tag-green">2,877 Sessions/mo</span><span class="tag tag-green">152 Phone &amp; Zalo Clicks</span><span class="tag tag-blue">200+ Articles</span><span class="tag tag-blue">Local SEO &amp; GA4</span></div>
+                    </div>
+                    <div class="result-item" data-project-id="movesync" onclick="openCaseStudy('movesync')">
+                        <div class="result-header">
+                            <div class="result-favicon" style="background-color: #1a73e8">M</div>
+                            <div class="result-domain">movesync.com › seo-specialist</div>
+                        </div>
+                        <h3 class="result-title">SEO Specialist - Movesync (Jun 2025 – Apr 2026)</h3>
+                        <div class="result-snippet">&quot;Worked with the SEO team to optimize a large website serving 1.3M monthly active users. Researched keywords, built topic clusters, published 500+ SEO articles, audited technical issues, and monitored search performance.&quot;</div>
+                        <div class="result-tags"><span class="tag tag-blue">Technical SEO</span><span class="tag tag-green">1.3M Users/mo</span><span class="tag tag-green">500+ SEO Articles</span><span class="tag tag-blue">Topic Cluster</span></div>
+                    </div>
+                    <div class="result-item" data-project-id="ducduong" onclick="openCaseStudy('ducduong')">
+                        <div class="result-header">
+                            <div class="result-favicon" style="background-color: transparent"><img src="/assets/ducduong/logo-ducduong.png" alt="Duc Duong Co." style="width:100%; height:100%; border-radius:50%; object-fit:cover;"></div>
+                            <div class="result-domain">ducduong.com › digital-marketing-executive</div>
+                        </div>
+                        <h3 class="result-title">Digital Marketing Executive - Duc Duong Co. (Mar 2024 – Apr 2025)</h3>
+                        <div class="result-snippet">&quot;Optimized on-page SEO and published 77 articles, with 10 ranking in Google&#x27;s top 10. Grew website traffic from zero to about 1,700 visits per month, created social media photos and videos, and optimized Ads to 17K VND/message.&quot;</div>
+                        <div class="result-tags"><span class="tag tag-green">0 → 1,700 Visits/mo</span><span class="tag tag-green">77 Articles · 10 Top 10</span><span class="tag tag-blue">On-page SEO</span><span class="tag tag-orange">Social &amp; Ads</span></div>
+                    </div>
+                    <div class="result-item" data-project-id="xomgiadung" onclick="openCaseStudy('xomgiadung')">
+                        <div class="result-header">
+                            <div class="result-favicon" style="background-color: transparent"><img src="/assets/xomgiadung/logo-xomgiadung.png" alt="Xom Gia Dung" style="width:100%; height:100%; border-radius:50%; object-fit:cover;"></div>
+                            <div class="result-domain">xomgiadung.com › co-founder</div>
+                        </div>
+                        <h3 class="result-title">Co-Founder &amp; Marketing Lead - Xom Gia Dung (Jan 2024 – Apr 2024)</h3>
+                        <div class="result-snippet">&quot;Built from scratch. Managed omnichannel marketing end-to-end. Generated 300M VND in revenue within 4 months and grew TikTok to 6K+ followers. This taught me that real marketing drives revenue, not just traffic.&quot;</div>
+                        <div class="result-tags"><span class="tag tag-green">300M VND / 4 mos</span><span class="tag tag-blue">TikTok 6K+</span><span class="tag tag-orange">E-commerce</span><span class="tag tag-blue">Omnichannel</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cột phải (Knowledge Panel) -->
+            <div class="serp-right">
+                <div class="kp-container sticky" id="kp-display">
+                    <div class="kp-compact-body">
+                        <div class="kp-avatar-box">
+                            <img src="/assets/Ảnh avatar/avatar.png" alt="Đỗ Văn Hải" class="kp-avatar">
+                            <div>
+                                <h2 class="kp-name" id="kp-name">Đỗ Văn Hải</h2>
+                                <div class="kp-subtitle" id="kp-subtitle">SEO Specialist · Technical SEO · AI &amp; Automation</div>
+                            </div>
+                        </div>
+                        <div class="kp-bio" id="kp-bio">&quot;I have over 3 years of digital marketing experience, including more than 2 years in SEO. I manage SEO projects independently using business goals, data, and available resources, and use AI and automation to standardize workflows.&quot;</div>
+                        <div class="kp-line-divider"></div>
+                        <div class="kp-info-row"><span class="kp-info-label" id="kp-birth-label">Born:</span><span
+                                class="kp-info-val" id="kp-birth-val">2003</span></div>
+                        <div class="kp-info-row"><span class="kp-info-label" id="kp-location-label">Location:</span><span
+                                class="kp-info-val" id="kp-location-val">Ho Chi Minh City</span></div>
+                        <div class="kp-info-row"><span class="kp-info-label" id="kp-email-label">Email:</span><a
+                                href="mailto:dohai12711@gmail.com" class="kp-link">dohai12711@gmail.com</a></div>
+                        <div class="kp-info-row"><span class="kp-info-label" id="kp-phone-label">Phone:</span><span
+                                class="kp-info-val" id="kp-phone-val">+84 968 819 344</span></div>
+                        <div class="kp-info-row"><span class="kp-info-label" id="kp-edu-label">Education:</span><span
+                                class="kp-info-val" id="kp-edu-val">FPT Polytechnic College · Business Administration · Digital Marketing (2022 – 2024)</span></div>
+                        <div class="kp-btn-group">
+                            <button class="btn-blue w-100" id="btn-kp-expand">View full profile</button>
+                            <a href="tel:+84968819344" id="btn-kp-contact" class="btn-outline w-100 text-center block">Contact now</a>
+                        </div>
+                        <div class="kp-hint" id="kp-hint">Click to view details →</div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- KNOWLEDGE PANEL OVERLAY EXPAND -->
+    <div id="kp-modal-wrapper" style="display: none;">
+        <div id="kp-overlay-backdrop" class="kp-overlay-backdrop"></div>
+        <div id="kp-expanded-panel" class="kp-expanded-panel">
+            <button id="kp-close-btn" class="close-btn-abs light" aria-label="Close">✕</button>
+            <div class="kp-hero-banner">
+                <img src="/assets/Ảnh avatar/avatar.png" alt="Đỗ Văn Hải" class="kp-huge-avatar">
+                <h2 class="kp-exp-name" id="kp-exp-name">Đỗ Văn Hải</h2>
+                <p class="kp-exp-role" id="kp-exp-role">SEO Specialist · Technical SEO · AI &amp; Automation · 2003</p>
+            </div>
+
+            <div class="kp-exp-body">
+                <div class="kp-exp-quote" id="kp-exp-quote">&quot;I have over 3 years of digital marketing experience, including more than 2 years in SEO. I manage SEO projects independently, using business goals, data and available resources to set priorities. I use AI and automation to standardize workflows.&quot;</div>
+
+                <div class="kp-exp-stats-grid" id="kp-exp-stats-grid">
+                    <div class="kp-stat-box">
+                        <div class="kp-stat-val">3+ yrs</div>
+                        <div class="kp-stat-lbl">Digital Marketing</div>
+                    </div>
+                    <div class="kp-stat-box">
+                        <div class="kp-stat-val">2+ yrs</div>
+                        <div class="kp-stat-lbl">SEO Focus</div>
+                    </div>
+                    <div class="kp-stat-box">
+                        <div class="kp-stat-val">2,877</div>
+                        <div class="kp-stat-lbl">Sessions/mo (GA4)</div>
+                    </div>
+                    <div class="kp-stat-box">
+                        <div class="kp-stat-val">152</div>
+                        <div class="kp-stat-lbl">Phone &amp; Zalo Clicks</div>
+                    </div>
+                </div>
+
+                <div class="kp-divider"></div>
+
+                <div id="kp-skills-container">
+                <div class="kp-skills-block">
+                    <div class="kp-label-small">SEO Strategy</div>
+                    <div class="kp-tag-list">
+                        <span class="tag tag-blue">Competitor Research</span>
+                        <span class="tag tag-blue">Search Intent</span>
+                        <span class="tag tag-blue">Topic Clusters</span>
+                        <span class="tag tag-blue">Local SEO</span>
+                        <span class="tag tag-blue">Internal Links</span>
+                    </div>
+                </div>
+                <div class="kp-skills-block">
+                    <div class="kp-label-small">Technical SEO</div>
+                    <div class="kp-tag-list">
+                        <span class="tag tag-blue">Screaming Frog</span>
+                        <span class="tag tag-blue">Semrush</span>
+                        <span class="tag tag-blue">Basic HTML</span>
+                        <span class="tag tag-blue">Crawl &amp; Indexing</span>
+                        <span class="tag tag-blue">Canonical</span>
+                        <span class="tag tag-blue">Core Web Vitals</span>
+                    </div>
+                </div>
+                <div class="kp-skills-block">
+                    <div class="kp-label-small">Analytics</div>
+                    <div class="kp-tag-list">
+                        <span class="tag tag-orange">GA4</span>
+                        <span class="tag tag-orange">Search Console</span>
+                        <span class="tag tag-orange">GTM</span>
+                        <span class="tag tag-orange">Keyword Tracking</span>
+                        <span class="tag tag-orange">Conversion Tracking</span>
+                    </div>
+                </div>
+                <div class="kp-skills-block">
+                    <div class="kp-label-small">AI &amp; Automation</div>
+                    <div class="kp-tag-list">
+                        <span class="tag tag-green">AI-Assisted Content Reviews</span>
+                        <span class="tag tag-green">Apps Script</span>
+                        <span class="tag tag-green">Make: SEO Reports &amp; Publishing</span>
+                    </div>
+                </div>
+                <div class="kp-skills-block">
+                    <div class="kp-label-small">Soft Skills</div>
+                    <div class="kp-tag-list">
+                        <span class="tag tag-green">Systems Thinking</span>
+                        <span class="tag tag-green">Independent Execution</span>
+                        <span class="tag tag-green">Data-Driven</span>
+                        <span class="tag tag-green">Results-Oriented</span>
+                        <span class="tag tag-green">Cross-Channel Thinking</span>
+                    </div>
+                </div>
+                </div>
+
+                <div class="kp-divider"></div>
+
+                <div class="kp-contact-grid" id="kp-contact-grid">
+                    <div class="kp-contact-item"><span class="lbl-grey">Email:</span> dohai12711@gmail.com</div>
+                    <div class="kp-contact-item"><span class="lbl-grey">Phone:</span> +84 968 819 344</div>
+                    <div class="kp-contact-item"><span class="lbl-grey">Location:</span> Ho Chi Minh City</div>
+                    <div class="kp-contact-item"><span class="lbl-grey">Education:</span> FPT Polytechnic (2022 – 2024)</div>
+                </div>
+
+                <div class="kp-exp-actions">
+                    <button class="btn-blue w-100" id="btn-kp-rec">Hire me now</button>
+                    <button class="btn-gray w-100" id="btn-kp-close-panel">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PHẦN 5: CASE STUDY FULLSCREEN -->
+    <div id="case-study-screen">
+        <div class="cs-wrapper">
+            <div class="cs-topbar">
+                <div class="cs-back" id="cs-back-btn">← Back to search results</div>
+                <div class="lang-switcher" role="group" aria-label="Switch language">
+                <button type="button" class="lang-btn" data-lang="vi" aria-pressed="false">VI</button>
+                <span class="lang-sep" aria-hidden="true">|</span>
+                <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+            </div>
+            </div>
+
+            <div class="cs-hero" id="cs-hero" style="border-left-color: #1a73e8">
+                <div class="cs-company" id="cs-company">Movesync</div>
+                <h1 class="cs-title" id="cs-title">SEO Specialist</h1>
+                <div class="cs-time" id="cs-time">Jun 2025 – Apr 2026</div>
+            </div>
+
+            <div class="cs-story" id="cs-story">Worked with the SEO team to optimize a large website with 1.3 million monthly active users. The biggest risk was legacy technical issues that could negatively impact organic traffic. I audited the site and collaborated with developers to resolve technical foundations first, then researched keywords, built topic clusters informed by real Google Ads search data, and published 500+ SEO articles while monitoring search performance. This experience reinforced that content is the outer layer, while Technical SEO, data, and teamwork are the structural backbone of any large-scale site.</div>
+
+            <div class="cs-metrics-grid" id="cs-metrics"><div class="cs-metric-box"><div class="cs-metric-val">1.3M</div><div class="cs-metric-lbl">Monthly Active Users</div></div><div class="cs-metric-box"><div class="cs-metric-val">500+</div><div class="cs-metric-lbl">SEO Articles Published</div></div><div class="cs-metric-box"><div class="cs-metric-val">10K+</div><div class="cs-metric-lbl">New Organic Visits</div></div></div>
+
+            <div class="cs-section mt-32">
+                <div class="cs-section-label" id="cs-actions-label">What I did</div>
+                <ul class="cs-todo-list" id="cs-actions"><li>Worked with the SEO team to optimize a large website.</li><li>Researched keywords, built topic clusters using real Search Ads data, and published 500+ SEO articles.</li><li>Audited the site, resolved technical issues, and monitored search performance via GA4 &amp; GSC.</li></ul>
+            </div>
+
+            <div class="cs-section mt-32" id="cs-proof-section">
+                <div class="cs-section-label" id="cs-proof-label">Real-world evidence</div>
+                <div class="cs-gallery-grid" id="cs-gallery"><div class="gallery-item" data-gallery-idx="0"><img src="/assets/movesync/movesync_ga4_1trieu.jpg" alt="GA4 - 1M+ traffic overview on Movesync" class="placeholder-img"><div class="gallery-caption">GA4 - 1M+ traffic overview on Movesync</div></div><div class="gallery-item" data-gallery-idx="1"><img src="/assets/movesync/movesync_cms_500posts.png" alt="CMS management with 500+ SEO-optimized articles" class="placeholder-img"><div class="gallery-caption">CMS management with 500+ SEO-optimized articles</div></div><div class="gallery-item" data-gallery-idx="2"><img src="/assets/movesync/GA4-movesync-nguon.jpg" alt="Traffic source and acquisition report" class="placeholder-img"><div class="gallery-caption">Traffic source and acquisition report</div></div></div>
+            </div>
+
+            <div class="cs-section mt-32">
+                <div class="cs-section-label" id="cs-tools-label">Tools &amp; skills</div>
+                <div class="tag-list mt-8" id="cs-tools"><span class="tag tag-blue">GA4</span><span class="tag tag-blue">Search Console</span><span class="tag tag-blue">Screaming Frog</span><span class="tag tag-blue">Semrush</span><span class="tag tag-blue">Ahrefs</span><span class="tag tag-blue">Google Ads Data</span></div>
+            </div>
+
+            <div class="cs-cta-container">
+                <button class="btn-blue cs-cta-btn" id="cs-cta-btn">Hire me for a similar project →</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- LIGHTBOX OVERLAY -->
+    <div id="lightbox-overlay" style="display:none; position:fixed; top:0; left:0;
+      width:100vw; height:100vh; z-index:9999; background:rgba(0,0,0,0.88);
+      align-items:center; justify-content:center; flex-direction:column;">
+        <span onclick="closeLightbox()" style="position:absolute; top:16px; right:20px;
+        color:white; font-size:28px; cursor:pointer; line-height:1;">✕</span>
+        <img id="lightbox-img" src="" style="max-width:90vw; max-height:80vh; object-fit:contain; border-radius:6px;" />
+        <div class="lb-caption" style="color:rgba(255,255,255,0.7); font-size:12px; margin-top:10px;"></div>
+    </div>
+
+    <script src="/i18n.js"></script>
+    <script src="/script.js"></script>
+</body>
+
+</html>

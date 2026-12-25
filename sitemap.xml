@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://dovanhai.vercel.app/vi</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dovanhai.vercel.app/vi" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dovanhai.vercel.app/en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dovanhai.vercel.app/en" />
+  </url>
+  <url>
+    <loc>https://dovanhai.vercel.app/en</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dovanhai.vercel.app/vi" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dovanhai.vercel.app/en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dovanhai.vercel.app/en" />
+  </url>
+  <url>
+    <loc>https://dovanhai.vercel.app/vi/projects/hapa</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dovanhai.vercel.app/vi/projects/hapa" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dovanhai.vercel.app/en/projects/hapa" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dovanhai.vercel.app/en/projects/hapa" />
+  </url>
+  <url>
+    <loc>https://dovanhai.vercel.app/en/projects/hapa</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dovanhai.vercel.app/vi/projects/hapa" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dovanhai.vercel.app/en/projects/hapa" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dovanhai.vercel.app/en/projects/hapa" />
+  </url>
+  <url>
+    <loc>https://dovanhai.vercel.app/vi/projects/suamayingiare</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dovanhai.vercel.app/vi/projects/suamayingiare" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dovanhai.vercel.app/en/projects/suamayingiare" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dovanhai.vercel.app/en/projects/suamayingiare" />
+  </url>
+  <url>
+    <loc>https://dovanhai.vercel.app/en/projects/suamayingiare</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dovanhai.vercel.app/vi/projects/suamayingiare" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dovanhai.vercel.app/en/projects/suamayingiare" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dovanhai.vercel.app/en/projects/suamayingiare" />
+  </url>
+  <url>
+    <loc>https://dovanhai.vercel.app/vi/projects/movesync</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dovanhai.vercel.app/vi/projects/movesync" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dovanhai.vercel.app/en/projects/movesync" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dovanhai.vercel.app/en/projects/movesync" />
+  </url>
+  <url>
+    <loc>https://dovanhai.vercel.app/en/projects/movesync</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dovanhai.vercel.app/vi/projects/movesync" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dovanhai.vercel.app/en/projects/movesync" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dovanhai.vercel.app/en/projects/movesync" />
+  </url>
+  <url>
+    <loc>https://dovanhai.vercel.app/vi/projects/ducduong</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dovanhai.vercel.app/vi/projects/ducduong" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dovanhai.vercel.app/en/projects/ducduong" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dovanhai.vercel.app/en/projects/ducduong" />
+  </url>
+  <url>
+    <loc>https://dovanhai.vercel.app/en/projects/ducduong</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dovanhai.vercel.app/vi/projects/ducduong" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dovanhai.vercel.app/en/projects/ducduong" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dovanhai.vercel.app/en/projects/ducduong" />
+  </url>
+  <url>
+    <loc>https://dovanhai.vercel.app/vi/projects/xomgiadung</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dovanhai.vercel.app/vi/projects/xomgiadung" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dovanhai.vercel.app/en/projects/xomgiadung" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dovanhai.vercel.app/en/projects/xomgiadung" />
+  </url>
+  <url>
+    <loc>https://dovanhai.vercel.app/en/projects/xomgiadung</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dovanhai.vercel.app/vi/projects/xomgiadung" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dovanhai.vercel.app/en/projects/xomgiadung" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dovanhai.vercel.app/en/projects/xomgiadung" />
+  </url>
+</urlset>

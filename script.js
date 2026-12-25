@@ -1,369 +1,849 @@
-const projects = {
-    movesync: {
-        id: 'movesync',
-        favicon: { color: '#1a73e8', letter: 'M' },
-        domain: 'movesync.com › seo-specialist',
-        title: 'SEO Specialist - Movesync Official (06/2025 - Nay)',
-        snippet: '"Không phải ai cũng được giao giữ 1.3 triệu Active Users/tháng. Tôi làm điều đó bằng cách triển khai 500+ bài chuẩn SEO, audit kỹ thuật liên tục và xây Topic Cluster từ data Google Ads thật."',
-        tags: [
-            { label: 'Technical SEO', type: 'blue' },
-            { label: '1.3M users/tháng', type: 'green' },
-            { label: 'Topic Cluster', type: 'blue' },
-            { label: 'GA4 & GSC', type: 'blue' }
-        ],
-        hero: { company: 'Movesync', role: 'SEO Specialist', time: '06/2025 – Nay' },
-        story: 'Tham gia vận hành hệ thống 1.3 triệu Active Users/tháng, mình nhận ra làm dự án lớn là bài toán của làm việc nhóm. Thời điểm đó, rủi ro lớn nhất là các lỗi kỹ thuật cũ (legacy) có thể kéo sập traffic bất cứ lúc nào. Thay vì hối thúc đẩy bài, mình chịu trách nhiệm Audit toàn diện phần Technical và ngồi lại với team Dev để xử lý triệt để nền tảng trước. Khi web đã "khỏe", mình mới lên bộ Topic Cluster dựa trên số liệu Google Ads thật để team Content tự tin viết 500+ bài chuẩn SEO. Trải nghiệm này dạy cho mình rằng: Content là lớp áo, nhưng Technical, Data và Teamwork mới là bộ khung giữ cho dự án đứng vững.',
-        metrics: [
-            { val: '1.3M', lbl: 'Active Users/tháng' },
-            { val: '500+', lbl: 'Bài SEO triển khai' },
-            { val: '10K+', lbl: 'Organic mới' }
-        ],
-        actions: [
-            'Audit toàn diện cấu trúc kỹ thuật website chặn spam score.',
-            'Lên outline và quản lý content sản xuất 500+ bài viết.',
-            'Sử dụng data thực tế từ chiến dịch Search Ads để xây dựng cấu trúc Topic Cluster sát intent người dùng nhất.'
-        ],
-        gallery: [
-            { url: 'assets/movesync/movesync_ga4_1trieu.jpg', caption: 'GA4 - 1 triệu traffic dự án Movesync' },
-            { url: 'assets/movesync/movesync_cms_500posts.png', caption: 'Quản trị CMS với 500+ bài viết chuẩn SEO' },
-            { url: 'assets/movesync/GA4-movesync-nguon.jpg', caption: 'Báo cáo nguồn lưu lượng truy cập' }
-        ],
-        tools: ['GA4', 'GSC', 'Screaming Frog', 'Ahrefs', 'Google Ads Data']
-    },
-    ducduong: {
-        id: 'ducduong',
-        favicon: { color: 'transparent', image: 'assets/ducduong/logo-ducduong.png' },
-        domain: 'ducduong.com › marketing-fullstack',
-        title: 'Nhân viên Marketing Fullstack - Đức Dương Co. (03/2024 - 04/2025)',
-        snippet: '"Bắt đầu từ website 0 traffic. Kết thúc với 1.7K organic, 77 bài viết, 10 bài top 10 và chi phí Ads 17K/tin nhắn. Không chỉ SEO - còn quay chụp, chạy Ads, đọc data và ra quyết định."',
-        tags: [
-            { label: '0 → 1.7K traffic', type: 'green' },
-            { label: 'Google + FB Ads', type: 'orange' },
-            { label: 'Fullstack Marketing', type: 'blue' },
-            { label: 'Content', type: 'blue' }
-        ],
-        hero: { company: 'Đức Dương Co.', role: 'Marketing Fullstack', time: '03/2024 – 04/2025' },
-        story: 'Bắt đầu dự án, website hoàn toàn là con số 0 tròn trĩnh - 0 traffic, 0 keyword. Áp lực là phải ra lead với ngân sách hạn hẹp. Tôi tự tay làm mọi thứ từ viết 77 bài SEO onpage, quay chụp edit nội dung cho nền tảng Social, đến tự set up chiến dịch Google và Facebook Ads. Kết thúc bằng việc đẩy traffic lên 1.7K, đưa 10 bài vào Top 10 và ép giá tin nhắn xuống còn mốc lý tưởng 17K. Bài học: Khi không có ngân sách khủng, sự linh hoạt (full-stack) và khả năng test liên tục định đoạt người thắng.',
-        metrics: [
-            { val: '1.7K', lbl: 'Organic Traffic' },
-            { val: '77', lbl: 'Bài viết Onpage' },
-            { val: '10', lbl: 'Bài viết Top 10' },
-            { val: '17K', lbl: 'Chi phí/tin nhắn Ads' }
-        ],
-        actions: [
-            'Tự triển khai từ A-Z 77 bài chuẩn SEO. 10 bài lọt top 10 tự nhiên.',
-            'Quay, chụp và edit video ngắn đa nền tảng (Tiktok, Reels).',
-            'Thiết lập, đo lường và tối ưu Ads FB/Google để có CPA siêu rẻ (17K/lead).'
-        ],
-        gallery: [
-            { url: 'assets/ducduong/ducduong_seo_ranking.png', caption: 'Thứ hạng từ khóa SEO ngành thiết bị y tế' },
-            { url: 'assets/ducduong/semrush-ducduong.png', caption: 'Phân tích traffic từ Semrush' },
-            { url: 'assets/ducduong/ducduong_kinhhienvi.png', caption: 'Landing page sản phẩm chủ đạo' }
-        ],
-        tools: ['WordPress', 'Google Ads', 'Meta Ads', 'CapCut', 'Canva']
-    },
-    xomgiadung: {
-        id: 'xomgiadung',
-        favicon: { color: 'transparent', image: 'assets/xomgiadung/logo-xomgiadung.png' },
-        domain: 'xomgiadung.com › co-founder',
-        title: 'Co-Founder & Marketing Lead - Xóm Gia Dụng (01/2024 - 04/2024)',
-        snippet: '"Tự xây từ đầu. Tự vận hành đa kênh. 300 triệu VNĐ doanh thu trong 4 tháng. Kênh TikTok 6K followers. Đây là lúc tôi học được rằng marketing thật sự là tạo ra tiền, không phải chỉ traffic."',
-        tags: [
-            { label: '300M / 4 tháng', type: 'green' },
-            { label: 'TikTok 6K+', type: 'blue' },
-            { label: 'E-commerce', type: 'orange' },
-            { label: 'Đa kênh', type: 'blue' }
-        ],
-        hero: { company: 'Xóm Gia Dụng', role: 'Co-Founder & Marketing Lead', time: '01/2024 – 04/2024' },
-        story: 'Đây không chỉ là nhận lương làm việc, mà là cuộc chiến khởi nghiệp. Tự xây từ đầu nền tảng web e-commerce và tự tay vận hành marketing đa kênh. Đẩy mạnh mảng short-video giúp kênh TikTok đạt 6,000+ followers tự nhiên trong thời gian rất ngắn. Kết quả mang lại mức doanh thu 300 triệu VNĐ trong vòng 4 tháng tiên quyết. Đây là lúc tôi học được rẳng marketing thật sự là phải gắn với P&L, phải tạo ra tiền thật sự, chứ không phải chỉ là vanity metrics (số liệu ảo) như lượng traffic không ra đơn.',
-        metrics: [
-            { val: '300M', lbl: 'Doanh thu 4 tháng' },
-            { val: '6K+', lbl: 'TikTok Followers' },
-            { val: 'Đa kênh', lbl: 'Omnichannel' }
-        ],
-        actions: [
-            'Thiết lập toàn bộ hệ thống web thương mại điện tử Xomgiadung.com.',
-            'Lên ý tưởng, quay video, phát triển kênh TikTok "xom.giadung".',
-            'Chạy chiến dịch chuyển đổi ra số trực tiếp cho các mùa sale ngắn hạn.'
-        ],
-        gallery: [
-            { url: 'assets/xomgiadung/facebook-xomgiadung.png', caption: 'Quản lý Fanpage và hệ thống quảng cáo Facebook' },
-            { url: 'assets/xomgiadung/xomgiadung_profile.png', caption: 'Giao diện Profile TikTok 6K Followers' }
-        ],
-        tools: ['Woo', 'TikTok Seller', 'Ads Manager']
-    },
-    suamayingiare: {
-        id: 'suamayingiare',
-        favicon: { color: 'transparent', image: 'assets/suamayingiare/logo-suamayingiare.png' },
-        domain: 'suamayingiare.com › seo-case-study',
-        title: 'Chuyên viên SEO Freelance - Suamayingiare.com',
-        snippet: '"Case study Local SEO đầu tiên tôi tự nhận. Từ 10 lên 1.500 organic traffic/tháng. Audit kỹ thuật, lập phễu chuyển đổi, tracking GA4 + GSC. Từ đây tôi hiểu SEO phải đo bằng chuyển đổi, không phải click."',
-        tags: [
-            { label: '10 → 1.5K traffic', type: 'green' },
-            { label: 'Local SEO', type: 'blue' },
-            { label: 'Conversion Funnel', type: 'blue' },
-            { label: 'GA4 & GSC', type: 'blue' }
-        ],
-        hero: { company: 'Suamayingiare.com', role: 'Chuyên viên SEO (Freelance)', time: 'Dự án Freelance' },
-        story: 'Đây là case study Local SEO đầu tiên tôi đánh cược tự nhận làm độc lập. Xuất phát điểm trang web tơi tả và mốc traffic lẹt đẹt ~10/tháng. Sau vài tuần audit kỹ thuật, sửa luồng user flow và nhồi Local SEO mạnh mẽ, con số nhảy tọt lên 1.500 organic traffic/tháng. Hệ thống Tracking GA4 + GSC lần đầu tiên được đo ni đóng giày chặt chẽ cho khách hàng. Từ lúc này, tôi hiểu rõ rệt: SEO mảng Local bắt buộc phải đo bằng điện thoại reng (chuyển đổi), tuyệt đối không phải bằng số click chuột vô nghĩa.',
-        metrics: [
-            { val: '150x', lbl: 'Tốc độ tăng trưởng' },
-            { val: '1.5K', lbl: 'Organic Traffic' },
-            { val: 'Top 1', lbl: 'Keyword Local' }
-        ],
-        actions: [
-            'Audit tổng thể Technical SEO website ngành dịch vụ sửa chữa.',
-            'Xây dựng và tối ưu hệ thống Local Map (Google Business Profile).',
-            'Thiết lập hệ thống tracking chuyển đổi cuộc gọi và điền form bằng GTM, GA4.'
-        ],
-        gallery: [
-            { url: 'assets/suamayingiare/gcs-suamayingiare.png', caption: 'GSC - Tăng trưởng traffic từ 10 lên 1.5K' },
-            { url: 'assets/suamayingiare/suamayin_map_top1.png', caption: 'Google Map Top 1 từ khóa ngành' },
-            { url: 'assets/suamayingiare/dashboard-suamayingiare.png', caption: 'Dashboard tracking chuyển đổi chi tiết' }
-        ],
-        tools: ['Google Business Profile', 'GTM', 'GA4', 'GSC', 'Yoast/RankMath']
+(function () {
+    const I18N = window.PORTFOLIO_I18N;
+    if (!I18N) return;
+
+    const LANG_STORAGE_KEY = 'portfolio_lang';
+    const TAB_KEYS = ['all', 'experience', 'projects', 'skills', 'contact'];
+    const CV_EXPERIENCE_IDS = ['hapa', 'suamayingiare', 'movesync', 'ducduong'];
+    let currentLang = I18N.DEFAULT_LANG;
+    let currentTab = 'all';
+    let currentProjectId = null;
+    let currentLightboxContext = null;
+    let introDone = false;
+
+    function escapeHtml(str) {
+        return String(str)
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;')
+            .replace(/'/g, '&#39;');
     }
-};
 
-document.addEventListener('DOMContentLoaded', () => {
-    // 1. Intro Animation Logic
-    const introScreen = document.getElementById('intro-screen');
-    const serpScreen = document.getElementById('serp-screen');
-    const introTyper = document.getElementById('intro-typer');
-    const searchLogo = document.getElementById('intro-logo');
-    const searchBox = document.getElementById('intro-box');
-
-    const textToType = "Đỗ Văn Hải";
-    const suggestionsData = [
-        "Đỗ Văn Hải SEO Specialist",
-        "Đỗ Văn Hải Portfolio",
-        "Đỗ Văn Hải kinh nghiệm thực chiến",
-        "Đỗ Văn Hải dự án thành công",
-        "Đỗ Văn Hải Movesync"
-    ];
-
-    let typeIndex = 0;
-    const suggestionsEl = document.getElementById('intro-suggestions');
-
-    function typeWriter() {
-        if (typeIndex < textToType.length) {
-            introTyper.textContent += textToType.charAt(typeIndex);
-            typeIndex++;
-
-            // Show suggestions after 3 characters
-            if (typeIndex >= 3) {
-                renderSuggestions(introTyper.textContent);
-                searchBox.classList.add('expanded');
-                suggestionsEl.style.display = 'block';
+    function getCookie(name) {
+        const prefix = name + '=';
+        const parts = document.cookie ? document.cookie.split(';') : [];
+        for (let i = 0; i < parts.length; i++) {
+            const c = parts[i].trim();
+            if (c.indexOf(prefix) === 0) {
+                return decodeURIComponent(c.substring(prefix.length));
             }
-
-            setTimeout(typeWriter, 80);
-        } else {
-            // Blink cursor & wait 400ms before fake enter
-            setTimeout(() => {
-                searchBox.classList.add('pulse-anim');
-                document.getElementById('intro-cursor').style.display = 'none';
-
-                // Animate box and logo away
-                setTimeout(() => {
-                    // Hide suggestions before transition
-                    suggestionsEl.style.display = 'none';
-                    searchBox.classList.remove('expanded');
-
-                    introScreen.classList.add('slide-up-fade');
-
-                    setTimeout(() => {
-                        introScreen.style.display = 'none';
-                        serpScreen.style.display = 'block';
-                        triggerSerpStaggeredFade();
-                    }, 400); // Wait for slide up
-                }, 400); // 400ms delay after typing
-            }, 400);
         }
+        return null;
     }
 
-    function renderSuggestions(currentText) {
-        suggestionsEl.innerHTML = suggestionsData.map(s => {
-            const display = s.replace(currentText, `<b>${currentText}</b>`);
-            return `
-                <div class="suggestion-item">
-                    <svg class="suggestion-icon" viewBox="0 0 24 24" width="16" height="16">
-                        <path fill="#9aa0a6" d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" />
-                    </svg>
-                    <div class="suggestion-text">${display}</div>
-                </div>
-            `;
+    function getSavedLang() {
+        try {
+            const ls = window.localStorage.getItem(LANG_STORAGE_KEY);
+            if (I18N.SUPPORTED_LANGS.indexOf(ls) !== -1) return ls;
+        } catch (e) { /* ignore storage errors */ }
+        const ck = getCookie(LANG_STORAGE_KEY);
+        if (I18N.SUPPORTED_LANGS.indexOf(ck) !== -1) return ck;
+        return null;
+    }
+
+    function saveLang(lang) {
+        if (I18N.SUPPORTED_LANGS.indexOf(lang) === -1) return;
+        try {
+            window.localStorage.setItem(LANG_STORAGE_KEY, lang);
+        } catch (e) { /* ignore storage errors */ }
+        document.cookie = LANG_STORAGE_KEY + '=' + encodeURIComponent(lang) + '; path=/; max-age=31536000; SameSite=Lax';
+    }
+
+    function detectBrowserLang() {
+        const langs = Array.isArray(navigator.languages) && navigator.languages.length
+            ? navigator.languages
+            : [navigator.language || navigator.userLanguage || ''];
+        const primary = String(langs[0] || '').toLowerCase();
+        if (primary === 'vi' || primary.indexOf('vi-') === 0) {
+            return 'vi';
+        }
+        return 'en';
+    }
+
+    function parseRoute(pathname, search) {
+        const cleanPath = (pathname || '/').replace(/\/+$/, '') || '/';
+        const segments = cleanPath.split('/').filter(Boolean);
+        let lang = null;
+        let explicitLang = false;
+        let projectId = null;
+
+        if (segments.length >= 1 && I18N.SUPPORTED_LANGS.indexOf(segments[0]) !== -1) {
+            lang = segments[0];
+            explicitLang = true;
+            if (segments.length >= 3 && segments[1] === 'projects') {
+                const candidate = segments[2];
+                if (I18N.PROJECT_ORDER.indexOf(candidate) !== -1) {
+                    projectId = candidate;
+                }
+            }
+        }
+
+        if (!projectId && search) {
+            try {
+                const params = new URLSearchParams(search);
+                const qProj = params.get('project');
+                if (qProj && I18N.PROJECT_ORDER.indexOf(qProj) !== -1) {
+                    projectId = qProj;
+                }
+            } catch (e) { /* ignore */ }
+        }
+
+        return { lang: lang, explicitLang: explicitLang, projectId: projectId };
+    }
+
+    function buildPath(lang, projectId) {
+        return projectId ? '/' + lang + '/projects/' + projectId : '/' + lang;
+    }
+
+    function resolveAssetUrl(url) {
+        if (!url) return '';
+        if (/^https?:\/\//i.test(url)) return url;
+        if (window.location.protocol === 'file:') {
+            const path = window.location.pathname;
+            const clean = url.replace(/^\/+/, '');
+            if (/\/(vi|en)\/projects\/[^/]+\/index\.html$/i.test(path)) {
+                return '../../../' + clean;
+            }
+            if (/\/(vi|en)\/index\.html$/i.test(path)) {
+                return '../' + clean;
+            }
+            return clean;
+        }
+        return url.charAt(0) === '/' ? url : '/' + url;
+    }
+
+    function upsertMeta(selector, attrName, attrValue, content) {
+        let el = document.head.querySelector(selector);
+        if (!el) {
+            el = document.createElement('meta');
+            el.setAttribute(attrName, attrValue);
+            document.head.appendChild(el);
+        }
+        el.setAttribute('content', content);
+    }
+
+    function upsertLink(selector, attrs) {
+        let el = document.head.querySelector(selector);
+        if (!el) {
+            el = document.createElement('link');
+            document.head.appendChild(el);
+        }
+        Object.keys(attrs).forEach(function (k) {
+            el.setAttribute(k, attrs[k]);
+        });
+    }
+
+    function updateSeoHead(lang, projectId) {
+        const t = I18N.translations[lang] || I18N.translations[I18N.DEFAULT_LANG];
+        const project = projectId ? I18N.getProject(lang, projectId) : null;
+        const pageTitle = project
+            ? project.hero.company + ' — ' + project.hero.role + ' | ' + t.meta.caseStudyTitleSuffix
+            : t.meta.title;
+        const pageDescription = project
+            ? project.snippet.replace(/^"|"$/g, '')
+            : t.meta.description;
+
+        const viUrl = I18N.SITE_URL + buildPath('vi', projectId);
+        const enUrl = I18N.SITE_URL + buildPath('en', projectId);
+        const canonicalUrl = lang === 'vi' ? viUrl : enUrl;
+
+        document.documentElement.lang = lang;
+        document.title = pageTitle;
+
+        upsertMeta('meta[name="description"]', 'name', 'description', pageDescription);
+        upsertMeta('meta[property="og:title"]', 'property', 'og:title', pageTitle);
+        upsertMeta('meta[property="og:description"]', 'property', 'og:description', pageDescription);
+        upsertMeta('meta[property="og:url"]', 'property', 'og:url', canonicalUrl);
+        upsertMeta('meta[property="og:locale"]', 'property', 'og:locale', t.ogLocale);
+
+        upsertLink('link[rel="canonical"]', { rel: 'canonical', href: canonicalUrl });
+        upsertLink('link[rel="alternate"][hreflang="vi"]', { rel: 'alternate', hreflang: 'vi', href: viUrl });
+        upsertLink('link[rel="alternate"][hreflang="en"]', { rel: 'alternate', hreflang: 'en', href: enUrl });
+        upsertLink('link[rel="alternate"][hreflang="x-default"]', { rel: 'alternate', hreflang: 'x-default', href: enUrl });
+    }
+
+    function updateLangSwitchers(lang) {
+        const t = I18N.translations[lang];
+        document.querySelectorAll('.lang-switcher').forEach(function (sw) {
+            sw.setAttribute('aria-label', t.header.langAriaLabel);
+        });
+        document.querySelectorAll('.lang-btn[data-lang]').forEach(function (btn) {
+            const isActive = btn.getAttribute('data-lang') === lang;
+            btn.classList.toggle('active', isActive);
+            btn.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+        });
+    }
+
+    function parseTabFromHash(hash) {
+        const clean = String(hash || '').replace(/^#/, '').toLowerCase();
+        return TAB_KEYS.indexOf(clean) !== -1 ? clean : 'all';
+    }
+
+    function renderAllResultsHtml(lang) {
+        const projects = I18N.getOrderedProjects(lang);
+        return projects.map(function (p) {
+            const tagsHtml = p.tags.map(function (tag) {
+                return '<span class="tag tag-' + escapeHtml(tag.type) + '">' + escapeHtml(tag.label) + '</span>';
+            }).join('');
+
+            const faviconContent = p.favicon.image
+                ? '<img src="' + escapeHtml(resolveAssetUrl(p.favicon.image)) + '" alt="' + escapeHtml(p.hero.company) + '" style="width:100%; height:100%; border-radius:50%; object-fit:cover;">'
+                : escapeHtml(p.favicon.letter);
+
+            return '<div class="result-item" data-project-id="' + escapeHtml(p.id) + '" onclick="openCaseStudy(\'' + escapeHtml(p.id) + '\')">' +
+                '<div class="result-header">' +
+                    '<div class="result-favicon" style="background-color: ' + escapeHtml(p.favicon.color) + '">' + faviconContent + '</div>' +
+                    '<div class="result-domain">' + escapeHtml(p.domain) + '</div>' +
+                '</div>' +
+                '<h3 class="result-title">' + escapeHtml(p.title) + '</h3>' +
+                '<div class="result-snippet">' + escapeHtml(p.snippet) + '</div>' +
+                '<div class="result-tags">' + tagsHtml + '</div>' +
+            '</div>';
         }).join('');
     }
 
-    setTimeout(typeWriter, 300); // Initial delay
+    function renderExperienceTabHtml(lang) {
+        const t = I18N.translations[lang];
+        const tv = t.tabViews.experience;
+        const expCards = CV_EXPERIENCE_IDS.map(function (id) {
+            const p = I18N.getProject(lang, id);
+            if (!p) return '';
+            const bullets = p.actions.map(function (a) {
+                return '<li>' + escapeHtml(a) + '</li>';
+            }).join('');
+            return '<div class="tab-card clickable" onclick="openCaseStudy(\'' + escapeHtml(p.id) + '\')">' +
+                '<div class="exp-card-top">' +
+                    '<div>' +
+                        '<div class="exp-card-company">' + escapeHtml(p.hero.company) + '</div>' +
+                        '<div class="exp-card-role">' + escapeHtml(p.hero.role) + '</div>' +
+                    '</div>' +
+                    '<span class="exp-card-time">' + escapeHtml(p.hero.time) + '</span>' +
+                '</div>' +
+                '<ul class="exp-card-list">' + bullets + '</ul>' +
+                '<span class="tab-card-link">' + escapeHtml(tv.viewCaseStudy) + '</span>' +
+            '</div>';
+        }).join('');
 
-    function triggerSerpStaggeredFade() {
-        const els = [
-            document.querySelector('.serp-header'),
-            document.querySelector('.serp-navbar-wrap'),
-            document.querySelector('.stats-bar'),
-            ...document.querySelectorAll('.result-item'),
-            document.querySelector('.serp-right')
-        ];
+        const eduBlock =
+            '<div class="result-divider mt-32">' + escapeHtml(tv.eduDivider) + '</div>' +
+            '<div class="tab-card">' +
+                '<div class="exp-card-top" style="margin-bottom: 0;">' +
+                    '<div>' +
+                        '<div class="exp-card-company" style="color: #202124;">' + escapeHtml(tv.eduSchool) + '</div>' +
+                        '<div class="exp-card-role">' + escapeHtml(tv.eduMajor) + '</div>' +
+                    '</div>' +
+                    '<span class="exp-card-time">' + escapeHtml(tv.eduTime) + '</span>' +
+                '</div>' +
+            '</div>';
 
-        els.forEach((el, index) => {
-            if (el) {
-                el.style.opacity = 0;
-                el.style.transform = 'translateY(20px)';
-                el.style.animation = `fadeUp 0.4s ease forwards ${index * 0.08}s`;
-            }
-        });
+        return expCards + eduBlock;
     }
 
-    // 2. Render Results Function
-    const resultsContainer = document.getElementById('results-container');
-    Object.keys(projects).forEach(key => {
-        const p = projects[key];
-        const tagsHtml = p.tags.map(t => `<span class="tag tag-${t.type}">${t.label}</span>`).join('');
-
-        const faviconContent = p.favicon.image
-            ? `<img src="${p.favicon.image}" alt="Logo" style="width:100%; height:100%; border-radius:50%; object-fit:cover;">`
-            : p.favicon.letter;
-
-        const resultHTML = `
-            <div class="result-item" onclick="openCaseStudy('${p.id}')">
-                <div class="result-header">
-                    <div class="result-favicon" style="background-color: ${p.favicon.color}">${faviconContent}</div>
-                    <div class="result-domain">${p.domain}</div>
-                </div>
-                <h3 class="result-title">${p.title}</h3>
-                <div class="result-snippet">${p.snippet}</div>
-                <div class="result-tags">${tagsHtml}</div>
-            </div>
-        `;
-        resultsContainer.innerHTML += resultHTML;
-    });
-
-    // 3. Knowledge Panel Expansion
-    const kpWrapper = document.getElementById('kp-modal-wrapper');
-    const kpContainer = document.getElementById('kp-display');
-    const kpOverlay = document.getElementById('kp-expanded-panel');
-    const kpBackdrop = document.getElementById('kp-overlay-backdrop');
-
-    function openKP() {
-        if (window.innerWidth < 768) return;
-        kpWrapper.style.display = 'flex';
-        // Force reflow
-        kpOverlay.offsetWidth;
-
-        kpOverlay.classList.add('active');
-        kpBackdrop.classList.add('active');
-        document.body.style.overflow = 'hidden'; // chặn scroll body khi modal mở
+    function renderProjectsTabHtml(lang) {
+        const t = I18N.translations[lang];
+        const tv = t.tabViews.projects;
+        const projects = I18N.getOrderedProjects(lang);
+        return projects.map(function (p) {
+            const thumb = p.gallery && p.gallery.length > 0
+                ? '<img class="proj-card-thumb" src="' + escapeHtml(resolveAssetUrl(p.gallery[0].url)) + '" alt="' + escapeHtml(p.hero.company) + '">'
+                : '';
+            const metricsHtml = p.metrics.map(function (m) {
+                return '<span class="proj-metric-pill"><strong>' + escapeHtml(m.val) + '</strong>' + escapeHtml(m.lbl) + '</span>';
+            }).join('');
+            return '<div class="tab-card clickable" onclick="openCaseStudy(\'' + escapeHtml(p.id) + '\')">' +
+                '<div class="proj-card-body">' +
+                    '<div class="proj-card-main">' +
+                        '<div class="exp-card-top">' +
+                            '<div>' +
+                                '<div class="exp-card-company">' + escapeHtml(p.hero.company) + '</div>' +
+                                '<div class="exp-card-role">' + escapeHtml(p.hero.role) + '</div>' +
+                            '</div>' +
+                            '<span class="exp-card-time">' + escapeHtml(p.hero.time) + '</span>' +
+                        '</div>' +
+                        '<div class="result-snippet" style="margin-bottom: 8px;">' + escapeHtml(p.snippet) + '</div>' +
+                        '<div class="proj-metrics-inline">' + metricsHtml + '</div>' +
+                        '<span class="tab-card-link">' + escapeHtml(tv.viewCaseStudy) + '</span>' +
+                    '</div>' +
+                    thumb +
+                '</div>' +
+            '</div>';
+        }).join('');
     }
 
-    function closeKP() {
-        kpOverlay.classList.remove('active');
-        kpBackdrop.classList.remove('active');
-        document.body.style.overflow = ''; // khôi phục scroll
-        setTimeout(() => {
-            kpWrapper.style.display = 'none';
-        }, 320);
+    function renderSkillsTabHtml(lang) {
+        const kp = I18N.translations[lang].kp;
+        const cards = kp.skillGroups.map(function (group, idx) {
+            const isLastOdd = idx === kp.skillGroups.length - 1 && kp.skillGroups.length % 2 === 1;
+            const tags = group.items.map(function (item) {
+                return '<span class="tag tag-' + escapeHtml(group.type) + '">' + escapeHtml(item) + '</span>';
+            }).join('');
+            return '<div class="tab-card' + (isLastOdd ? ' full-span' : '') + '">' +
+                '<div class="skill-card-title">' + escapeHtml(group.label) + '</div>' +
+                '<div class="kp-tag-list">' + tags + '</div>' +
+            '</div>';
+        }).join('');
+        return '<div class="skills-tab-grid">' + cards + '</div>';
     }
 
-    document.getElementById('btn-kp-expand').addEventListener('click', openKP);
-    kpContainer.addEventListener('click', (e) => {
-        if (!e.target.closest('.btn-blue') && !e.target.closest('.kp-link')) {
-            openKP();
+    function renderContactTabHtml(lang) {
+        const t = I18N.translations[lang];
+        const kp = t.kp;
+        const cv = t.tabViews.contact;
+        return '<div class="tab-card">' +
+            '<div class="contact-headline">' + escapeHtml(cv.headline) + '</div>' +
+            '<div class="contact-subtext">' + escapeHtml(cv.subtext) + '</div>' +
+            '<div class="contact-rows">' +
+                '<div class="kp-info-row"><span class="kp-info-label">' + escapeHtml(kp.info.emailLabel) + '</span><a href="mailto:' + escapeHtml(kp.info.emailVal) + '" class="kp-link">' + escapeHtml(kp.info.emailVal) + '</a></div>' +
+                '<div class="kp-info-row"><span class="kp-info-label">' + escapeHtml(kp.info.phoneLabel) + '</span><a href="' + escapeHtml(kp.info.phoneHref) + '" class="kp-link">' + escapeHtml(kp.info.phoneVal) + '</a></div>' +
+                '<div class="kp-info-row"><span class="kp-info-label">' + escapeHtml(kp.info.locationLabel) + '</span><span class="kp-info-val">' + escapeHtml(kp.info.locationVal) + '</span></div>' +
+                '<div class="kp-info-row"><span class="kp-info-label">' + escapeHtml(cv.portfolioLabel) + '</span><a href="' + escapeHtml(I18N.SITE_URL) + '" target="_blank" rel="noopener" class="kp-link">dovanhai.vercel.app</a></div>' +
+                '<div class="kp-info-row"><span class="kp-info-label">' + escapeHtml(kp.info.eduLabel) + '</span><span class="kp-info-val">' + escapeHtml(kp.info.eduVal) + '</span></div>' +
+            '</div>' +
+            '<div class="contact-actions">' +
+                '<a href="mailto:' + escapeHtml(kp.info.emailVal) + '" class="btn-blue">' + escapeHtml(cv.emailBtn) + '</a>' +
+                '<a href="' + escapeHtml(kp.info.phoneHref) + '" class="btn-outline">' + escapeHtml(cv.callBtn) + '</a>' +
+                '<button type="button" class="btn-gray" id="contact-open-kp-btn">' + escapeHtml(cv.profileBtn) + '</button>' +
+            '</div>' +
+        '</div>';
+    }
+
+    function renderSerp(lang) {
+        const t = I18N.translations[lang];
+        const tabKeys = t.tabKeys || TAB_KEYS;
+
+        const searchInput = document.getElementById('serp-search-input');
+        if (searchInput) searchInput.value = t.header.searchQuery;
+
+        const tabsEl = document.getElementById('serp-tabs');
+        if (tabsEl) {
+            tabsEl.innerHTML = t.tabs.map(function (label, idx) {
+                const key = tabKeys[idx] || 'all';
+                const isActive = key === currentTab;
+                return '<div class="tab' + (isActive ? ' active' : '') + '" role="tab" tabindex="0" data-tab="' + escapeHtml(key) + '" aria-selected="' + (isActive ? 'true' : 'false') + '">' + escapeHtml(label) + '</div>';
+            }).join('');
+
+            tabsEl.querySelectorAll('.tab[data-tab]').forEach(function (tabEl) {
+                tabEl.addEventListener('click', function () {
+                    window.switchTab(tabEl.getAttribute('data-tab'));
+                });
+                tabEl.addEventListener('keydown', function (e) {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault();
+                        window.switchTab(tabEl.getAttribute('data-tab'));
+                    }
+                });
+            });
         }
-    });
 
-    document.getElementById('kp-close-btn').addEventListener('click', closeKP);
-    document.getElementById('btn-kp-close-panel').addEventListener('click', closeKP);
-    kpBackdrop.addEventListener('click', closeKP);
+        const metaEl = document.getElementById('serp-meta');
+        const statsEl = document.getElementById('stats-bar');
+        const dividerEl = document.getElementById('result-divider');
+        const resultsContainer = document.getElementById('results-container');
 
+        if (statsEl) {
+            statsEl.innerHTML = t.serp.stats.map(function (s) {
+                return '<div class="stat-item">' +
+                    '<div class="stat-val">' + escapeHtml(s.val) + '</div>' +
+                    '<div class="stat-lbl">' + escapeHtml(s.lbl) + '</div>' +
+                    '</div>';
+            }).join('');
+            statsEl.style.display = currentTab === 'all' ? '' : 'none';
+        }
 
-    // 4. Case Study Logic
-    const vSerp = document.getElementById('serp-screen');
-    const vCaseStudy = document.getElementById('case-study-screen');
-    const csBackBtn = document.getElementById('cs-back-btn');
+        if (currentTab === 'all') {
+            if (metaEl) metaEl.textContent = t.serp.metaCount;
+            if (dividerEl) dividerEl.textContent = t.serp.resultDivider;
+            if (resultsContainer) resultsContainer.innerHTML = renderAllResultsHtml(lang);
+        } else if (currentTab === 'experience') {
+            if (metaEl) metaEl.textContent = t.tabViews.experience.metaCount;
+            if (dividerEl) dividerEl.textContent = t.tabViews.experience.divider;
+            if (resultsContainer) resultsContainer.innerHTML = renderExperienceTabHtml(lang);
+        } else if (currentTab === 'projects') {
+            if (metaEl) metaEl.textContent = t.tabViews.projects.metaCount;
+            if (dividerEl) dividerEl.textContent = t.tabViews.projects.divider;
+            if (resultsContainer) resultsContainer.innerHTML = renderProjectsTabHtml(lang);
+        } else if (currentTab === 'skills') {
+            if (metaEl) metaEl.textContent = t.tabViews.skills.metaCount;
+            if (dividerEl) dividerEl.textContent = t.tabViews.skills.divider;
+            if (resultsContainer) resultsContainer.innerHTML = renderSkillsTabHtml(lang);
+        } else if (currentTab === 'contact') {
+            if (metaEl) metaEl.textContent = t.tabViews.contact.metaCount;
+            if (dividerEl) dividerEl.textContent = t.tabViews.contact.divider;
+            if (resultsContainer) {
+                resultsContainer.innerHTML = renderContactTabHtml(lang);
+                const openBtn = document.getElementById('contact-open-kp-btn');
+                if (openBtn) {
+                    openBtn.addEventListener('click', function () {
+                        const kpExpand = document.getElementById('btn-kp-expand');
+                        if (kpExpand) kpExpand.click();
+                    });
+                }
+            }
+        }
+    }
 
-    window.openCaseStudy = function (id) {
-        const p = projects[id];
+    function renderKnowledgePanel(lang) {
+        const kp = I18N.translations[lang].kp;
 
-        // Populate
-        document.getElementById('cs-company').textContent = p.hero.company;
-        document.getElementById('cs-company').style.color = '#888';
-        // using the accent color for left border
-        document.getElementById('cs-hero').style.borderLeftColor = p.favicon.color;
+        const setText = function (id, val) {
+            const el = document.getElementById(id);
+            if (el) el.textContent = val;
+        };
+
+        setText('kp-name', kp.name);
+        setText('kp-subtitle', kp.subtitle);
+        setText('kp-bio', kp.bio);
+        setText('kp-birth-label', kp.info.birthLabel);
+        setText('kp-birth-val', kp.info.birthVal);
+        setText('kp-location-label', kp.info.locationLabel);
+        setText('kp-location-val', kp.info.locationVal);
+        setText('kp-email-label', kp.info.emailLabel);
+        setText('kp-phone-label', kp.info.phoneLabel);
+        setText('kp-phone-val', kp.info.phoneVal);
+        setText('kp-edu-label', kp.info.eduLabel);
+        setText('kp-edu-val', kp.info.eduVal);
+        setText('btn-kp-expand', kp.btnExpand);
+        setText('btn-kp-contact', kp.btnContact);
+        setText('kp-hint', kp.hint);
+
+        const contactLink = document.getElementById('btn-kp-contact');
+        if (contactLink) contactLink.setAttribute('href', kp.info.phoneHref);
+
+        // Expanded modal
+        setText('kp-exp-name', kp.name);
+        setText('kp-exp-role', kp.expandedRole);
+        setText('kp-exp-quote', kp.expandedQuote);
+
+        const expStatsEl = document.getElementById('kp-exp-stats-grid');
+        if (expStatsEl) {
+            expStatsEl.innerHTML = kp.expandedStats.map(function (s) {
+                return '<div class="kp-stat-box">' +
+                    '<div class="kp-stat-val">' + escapeHtml(s.val) + '</div>' +
+                    '<div class="kp-stat-lbl">' + escapeHtml(s.lbl) + '</div>' +
+                    '</div>';
+            }).join('');
+        }
+
+        const skillsContainer = document.getElementById('kp-skills-container');
+        if (skillsContainer) {
+            skillsContainer.innerHTML = kp.skillGroups.map(function (group) {
+                const tags = group.items.map(function (item) {
+                    return '<span class="tag tag-' + escapeHtml(group.type) + '">' + escapeHtml(item) + '</span>';
+                }).join('');
+                return '<div class="kp-skills-block">' +
+                    '<div class="kp-label-small">' + escapeHtml(group.label) + '</div>' +
+                    '<div class="kp-tag-list">' + tags + '</div>' +
+                    '</div>';
+            }).join('');
+        }
+
+        const contactGrid = document.getElementById('kp-contact-grid');
+        if (contactGrid) {
+            contactGrid.innerHTML =
+                '<div class="kp-contact-item"><span class="lbl-grey">' + escapeHtml(kp.contactShort.emailLabel) + '</span> ' + escapeHtml(kp.info.emailVal) + '</div>' +
+                '<div class="kp-contact-item"><span class="lbl-grey">' + escapeHtml(kp.contactShort.phoneLabel) + '</span> ' + escapeHtml(kp.contactShort.phoneVal) + '</div>' +
+                '<div class="kp-contact-item"><span class="lbl-grey">' + escapeHtml(kp.contactShort.locationLabel) + '</span> ' + escapeHtml(kp.contactShort.locationVal) + '</div>' +
+                '<div class="kp-contact-item"><span class="lbl-grey">' + escapeHtml(kp.contactShort.eduLabel) + '</span> ' + escapeHtml(kp.contactShort.eduVal) + '</div>';
+        }
+
+        setText('btn-kp-rec', kp.btnHire);
+        setText('btn-kp-close-panel', kp.btnClose);
+    }
+
+    function renderCaseStudy(lang, id) {
+        const t = I18N.translations[lang];
+        const p = I18N.getProject(lang, id);
+        if (!p) return;
+
+        document.getElementById('cs-back-btn').textContent = t.caseStudy.backBtn;
+        document.getElementById('cs-actions-label').textContent = t.caseStudy.actionsLabel;
+        document.getElementById('cs-proof-label').textContent = t.caseStudy.proofLabel;
+        document.getElementById('cs-tools-label').textContent = t.caseStudy.toolsLabel;
+        document.getElementById('cs-cta-btn').textContent = t.caseStudy.ctaBtn;
+
+        const companyEl = document.getElementById('cs-company');
+        companyEl.textContent = p.hero.company;
+        companyEl.style.color = '#888';
+
+        document.getElementById('cs-hero').style.borderLeftColor = p.favicon.accent || '#1a73e8';
         document.getElementById('cs-title').textContent = p.hero.role;
         document.getElementById('cs-time').textContent = p.hero.time;
-
         document.getElementById('cs-story').textContent = p.story;
 
-        document.getElementById('cs-metrics').innerHTML = p.metrics.map(m => `
-            <div class="cs-metric-box">
-                <div class="cs-metric-val">${m.val}</div>
-                <div class="cs-metric-lbl">${m.lbl}</div>
-            </div>
-        `).join('');
+        document.getElementById('cs-metrics').innerHTML = p.metrics.map(function (m) {
+            return '<div class="cs-metric-box">' +
+                '<div class="cs-metric-val">' + escapeHtml(m.val) + '</div>' +
+                '<div class="cs-metric-lbl">' + escapeHtml(m.lbl) + '</div>' +
+                '</div>';
+        }).join('');
 
-        document.getElementById('cs-actions').innerHTML = p.actions.map(a => `<li>${a}</li>`).join('');
+        document.getElementById('cs-actions').innerHTML = p.actions.map(function (a) {
+            return '<li>' + escapeHtml(a) + '</li>';
+        }).join('');
 
-        document.getElementById('cs-gallery').innerHTML = p.gallery.map(g => `
-            <div class="gallery-item" onclick="openLightbox('${g.url}', '${g.caption}')">
-                <img src="${g.url}" alt="${g.caption}" class="placeholder-img" onerror="this.src='https://placehold.co/400x300/e8f0fe/1a73e8?text=Image+Placeholder'">
-                <div class="gallery-caption">${g.caption}</div>
-            </div>
-        `).join('');
+        const proofSection = document.getElementById('cs-proof-section');
+        const galleryEl = document.getElementById('cs-gallery');
+        if (p.gallery && p.gallery.length > 0) {
+            proofSection.style.display = '';
+            galleryEl.innerHTML = p.gallery.map(function (g, idx) {
+                const src = resolveAssetUrl(g.url);
+                return '<div class="gallery-item" data-gallery-idx="' + idx + '">' +
+                    '<img src="' + escapeHtml(src) + '" alt="' + escapeHtml(g.caption) + '" class="placeholder-img">' +
+                    '<div class="gallery-caption">' + escapeHtml(g.caption) + '</div>' +
+                    '</div>';
+            }).join('');
 
-        document.getElementById('cs-tools').innerHTML = p.tools.map(t => `<span class="tag tag-blue">${t}</span>`).join('');
+            galleryEl.querySelectorAll('.gallery-item').forEach(function (item) {
+                item.addEventListener('click', function () {
+                    const idx = Number(item.getAttribute('data-gallery-idx'));
+                    const g = p.gallery[idx];
+                    if (g) {
+                        currentLightboxContext = { projectId: p.id, galleryIndex: idx };
+                        window.openLightbox(resolveAssetUrl(g.url), g.caption);
+                    }
+                });
+            });
+        } else {
+            proofSection.style.display = 'none';
+            galleryEl.innerHTML = '';
+        }
 
-        // Switch View
-        vSerp.style.display = 'none';
-        vCaseStudy.style.display = 'block';
-        window.scrollTo(0, 0);
+        document.getElementById('cs-tools').innerHTML = p.tools.map(function (tool) {
+            return '<span class="tag tag-blue">' + escapeHtml(tool) + '</span>';
+        }).join('');
+    }
 
-        // Small fade animation
-        vCaseStudy.style.animation = 'fadeIn 0.25s ease forwards';
-    };
+    function renderAll(lang) {
+        renderSerp(lang);
+        renderKnowledgePanel(lang);
+        updateLangSwitchers(lang);
+        if (currentProjectId) {
+            renderCaseStudy(lang, currentProjectId);
+            if (currentLightboxContext && currentLightboxContext.projectId === currentProjectId) {
+                const p = I18N.getProject(lang, currentProjectId);
+                const g = p && p.gallery[currentLightboxContext.galleryIndex];
+                const lbCaption = document.querySelector('#lightbox-overlay .lb-caption');
+                if (g && lbCaption) lbCaption.textContent = g.caption;
+            }
+        }
+        updateSeoHead(lang, currentProjectId);
+    }
 
-    csBackBtn.addEventListener('click', () => {
-        vCaseStudy.style.display = 'none';
-        vSerp.style.display = 'block';
-        // Reset transform animation state safely
-        const els = document.querySelectorAll('.serp-header, .serp-navbar-wrap, .stats-bar, .result-item, .serp-right');
-        els.forEach(el => {
-            el.style.opacity = 1;
-            el.style.transform = 'translateY(0)';
-            el.style.animation = 'none';
+    function pushOrReplaceUrl(path, replace, customHash) {
+        if (window.location.protocol === 'file:') return;
+        const suffix = typeof customHash === 'string' ? customHash : (window.location.hash || '');
+        const target = path + suffix;
+        const current = window.location.pathname.replace(/\/+$/, '') + (window.location.hash || '');
+        if (current === target) return;
+        const state = { lang: currentLang, projectId: currentProjectId, tab: currentTab };
+        if (replace) {
+            window.history.replaceState(state, '', target);
+        } else {
+            window.history.pushState(state, '', target);
+        }
+    }
+
+    document.addEventListener('DOMContentLoaded', function () {
+        const introScreen = document.getElementById('intro-screen');
+        const serpScreen = document.getElementById('serp-screen');
+        const caseStudyScreen = document.getElementById('case-study-screen');
+        const introTyper = document.getElementById('intro-typer');
+        const searchBox = document.getElementById('intro-box');
+        const suggestionsEl = document.getElementById('intro-suggestions');
+        const csBackBtn = document.getElementById('cs-back-btn');
+
+        // 1. Resolve initial route, tab & language
+        const route = parseRoute(window.location.pathname, window.location.search);
+        if (route.explicitLang) {
+            currentLang = route.lang;
+        } else {
+            currentLang = getSavedLang() || detectBrowserLang();
+        }
+        currentProjectId = route.projectId;
+        currentTab = currentProjectId ? 'all' : parseTabFromHash(window.location.hash);
+
+        // Normalize root URL to /vi or /en (and keep project deep link / tab hash if present)
+        if (!route.explicitLang) {
+            pushOrReplaceUrl(buildPath(currentLang, currentProjectId), true);
+        }
+
+        // Normalize avatar URLs for nested routes / file protocol
+        document.querySelectorAll('.kp-avatar, .kp-huge-avatar').forEach(function (img) {
+            img.setAttribute('src', resolveAssetUrl('/assets/Ảnh avatar/avatar.png'));
         });
-        window.scrollTo(0, 0);
-    });
 
-    // 5. Lightbox Logic
-    const lbOverlay = document.getElementById('lightbox-overlay');
-    const lbImg = document.getElementById('lightbox-img');
+        // Initial render in resolved language
+        renderAll(currentLang);
 
-    window.openLightbox = function (src, caption) {
-        lbImg.src = src;
-        // Fallback for placeholder
-        if (src.includes('REPLACE')) {
-            lbImg.src = 'https://placehold.co/800x600/e8f0fe/1a73e8?text=Image+Expanded';
+        // Tab switcher handler (keeps language & updates hash cleanly)
+        window.switchTab = function (tabKey) {
+            if (TAB_KEYS.indexOf(tabKey) === -1) return;
+            if (tabKey === currentTab && !currentProjectId) return;
+            currentTab = tabKey;
+            const hash = tabKey === 'all' ? '' : '#' + tabKey;
+            pushOrReplaceUrl(buildPath(currentLang, null), false, hash);
+            renderSerp(currentLang);
+            resetSerpElementsVisible();
+        };
+
+        // 2. Language switcher handler (keeps current page and project!)
+        window.switchLanguage = function (newLang) {
+            if (I18N.SUPPORTED_LANGS.indexOf(newLang) === -1) return;
+            saveLang(newLang);
+            if (newLang === currentLang) {
+                updateLangSwitchers(currentLang);
+                return;
+            }
+            currentLang = newLang;
+            pushOrReplaceUrl(buildPath(currentLang, currentProjectId), false);
+            renderAll(currentLang);
+        };
+
+        document.querySelectorAll('.lang-btn[data-lang]').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                window.switchLanguage(btn.getAttribute('data-lang'));
+            });
+        });
+
+        // Header logo click returns to current language home cleanly
+        const serpLogo = document.getElementById('serp-logo');
+        if (serpLogo) {
+            serpLogo.addEventListener('click', function () {
+                if (window.location.protocol === 'file:') {
+                    window.location.reload();
+                } else {
+                    window.location.href = buildPath(currentLang, null);
+                }
+            });
         }
-        lbOverlay.querySelector('.lb-caption').textContent = caption || '';
-        lbOverlay.style.display = 'flex';
-        document.body.style.overflow = 'hidden'; // chặn scroll body khi lightbox mở
-    }
 
-    window.closeLightbox = function () {
-        lbOverlay.style.display = 'none';
-        document.body.style.overflow = ''; // khôi phục scroll
-    }
+        // 3. Intro Animation Logic
+        function triggerSerpStaggeredFade() {
+            const els = [
+                document.querySelector('.serp-header'),
+                document.querySelector('.serp-navbar-wrap'),
+                document.querySelector('.stats-bar'),
+                ...document.querySelectorAll('.result-item'),
+                document.querySelector('.serp-right')
+            ];
 
-    lbOverlay.addEventListener('click', (e) => {
-        if (e.target === lbOverlay) closeLightbox();
-    });
-    // Global listeners for closing modal
-    window.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape') {
-            if (kpWrapper.style.display === 'flex') closeKP();
-            if (lbOverlay.style.display === 'flex') closeLightbox();
+            els.forEach(function (el, index) {
+                if (el) {
+                    el.style.opacity = 0;
+                    el.style.transform = 'translateY(20px)';
+                    el.style.animation = 'fadeUp 0.4s ease forwards ' + (index * 0.08) + 's';
+                }
+            });
         }
+
+        function resetSerpElementsVisible() {
+            const els = document.querySelectorAll('.serp-header, .serp-navbar-wrap, .stats-bar, .result-item, .serp-right');
+            els.forEach(function (el) {
+                el.style.opacity = 1;
+                el.style.transform = 'translateY(0)';
+                el.style.animation = 'none';
+            });
+        }
+
+        function showSerpView(skipIntroAnim) {
+            introDone = true;
+            introScreen.style.display = 'none';
+            caseStudyScreen.style.display = 'none';
+            serpScreen.style.display = 'block';
+            if (skipIntroAnim) {
+                resetSerpElementsVisible();
+            } else {
+                triggerSerpStaggeredFade();
+            }
+        }
+
+        function showCaseStudyView(id) {
+            introDone = true;
+            currentProjectId = id;
+            renderCaseStudy(currentLang, id);
+            updateSeoHead(currentLang, id);
+            introScreen.style.display = 'none';
+            serpScreen.style.display = 'none';
+            caseStudyScreen.style.display = 'block';
+            window.scrollTo(0, 0);
+            caseStudyScreen.style.animation = 'fadeIn 0.25s ease forwards';
+        }
+
+        if (currentProjectId) {
+            // Direct visit to /vi/projects/<id> or /en/projects/<id>: open case study immediately
+            showCaseStudyView(currentProjectId);
+        } else {
+            const introData = I18N.translations[currentLang].intro;
+            const textToType = introData.textToType;
+            const suggestionsData = introData.suggestions;
+            let typeIndex = 0;
+
+            function renderSuggestions(currentText) {
+                suggestionsEl.innerHTML = suggestionsData.map(function (s) {
+                    const display = escapeHtml(s).replace(escapeHtml(currentText), '<b>' + escapeHtml(currentText) + '</b>');
+                    return '<div class="suggestion-item">' +
+                        '<svg class="suggestion-icon" viewBox="0 0 24 24" width="16" height="16">' +
+                            '<path fill="#9aa0a6" d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" />' +
+                        '</svg>' +
+                        '<div class="suggestion-text">' + display + '</div>' +
+                    '</div>';
+                }).join('');
+            }
+
+            function typeWriter() {
+                if (introDone) return;
+                if (typeIndex < textToType.length) {
+                    introTyper.textContent += textToType.charAt(typeIndex);
+                    typeIndex++;
+                    if (typeIndex >= 3) {
+                        renderSuggestions(introTyper.textContent);
+                        searchBox.classList.add('expanded');
+                        suggestionsEl.style.display = 'block';
+                    }
+                    setTimeout(typeWriter, 80);
+                } else {
+                    setTimeout(function () {
+                        if (introDone) return;
+                        searchBox.classList.add('pulse-anim');
+                        document.getElementById('intro-cursor').style.display = 'none';
+
+                        setTimeout(function () {
+                            if (introDone) return;
+                            suggestionsEl.style.display = 'none';
+                            searchBox.classList.remove('expanded');
+                            introScreen.classList.add('slide-up-fade');
+
+                            setTimeout(function () {
+                                if (introDone) return;
+                                showSerpView(false);
+                            }, 400);
+                        }, 400);
+                    }, 400);
+                }
+            }
+
+            setTimeout(typeWriter, 300);
+        }
+
+        // 4. Knowledge Panel Expansion
+        const kpWrapper = document.getElementById('kp-modal-wrapper');
+        const kpContainer = document.getElementById('kp-display');
+        const kpOverlay = document.getElementById('kp-expanded-panel');
+        const kpBackdrop = document.getElementById('kp-overlay-backdrop');
+
+        function openKP(force) {
+            if (!force && window.innerWidth < 768) return;
+            kpWrapper.style.display = 'flex';
+            kpOverlay.offsetWidth; // Force reflow
+            kpOverlay.classList.add('active');
+            kpBackdrop.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeKP() {
+            kpOverlay.classList.remove('active');
+            kpBackdrop.classList.remove('active');
+            document.body.style.overflow = '';
+            setTimeout(function () {
+                kpWrapper.style.display = 'none';
+            }, 320);
+        }
+
+        document.getElementById('btn-kp-expand').addEventListener('click', function () { openKP(true); });
+        kpContainer.addEventListener('click', function (e) {
+            if (!e.target.closest('.btn-blue') && !e.target.closest('.btn-outline') && !e.target.closest('.kp-link')) {
+                openKP(false);
+            }
+        });
+
+        document.getElementById('kp-close-btn').addEventListener('click', closeKP);
+        document.getElementById('btn-kp-close-panel').addEventListener('click', closeKP);
+        kpBackdrop.addEventListener('click', closeKP);
+
+        const btnKpRec = document.getElementById('btn-kp-rec');
+        if (btnKpRec) {
+            btnKpRec.addEventListener('click', function () {
+                window.location.href = 'mailto:dohai12711@gmail.com';
+            });
+        }
+
+        // 5. Case Study Navigation
+        window.openCaseStudy = function (id, skipPush) {
+            if (I18N.PROJECT_ORDER.indexOf(id) === -1) return;
+            currentProjectId = id;
+            if (!skipPush) {
+                pushOrReplaceUrl(buildPath(currentLang, id), false, '');
+            }
+            showCaseStudyView(id);
+        };
+
+        function closeCaseStudy(skipPush) {
+            currentProjectId = null;
+            const hash = currentTab === 'all' ? '' : '#' + currentTab;
+            if (!skipPush) {
+                pushOrReplaceUrl(buildPath(currentLang, null), false, hash);
+            }
+            showSerpView(true);
+            updateSeoHead(currentLang, null);
+            window.scrollTo(0, 0);
+        }
+
+        csBackBtn.addEventListener('click', function () {
+            closeCaseStudy(false);
+        });
+
+        const csCtaBtn = document.getElementById('cs-cta-btn');
+        if (csCtaBtn) {
+            csCtaBtn.addEventListener('click', function () {
+                closeCaseStudy(false);
+                openKP(true);
+            });
+        }
+
+        // Support browser Back / Forward across /vi, /en, tabs, and /<lang>/projects/<id>
+        window.addEventListener('popstate', function () {
+            const next = parseRoute(window.location.pathname, window.location.search);
+            const nextLang = next.explicitLang ? next.lang : (getSavedLang() || detectBrowserLang());
+            currentLang = nextLang;
+            currentProjectId = next.projectId;
+            if (!currentProjectId) {
+                currentTab = parseTabFromHash(window.location.hash);
+            }
+            renderAll(currentLang);
+            if (currentProjectId) {
+                showCaseStudyView(currentProjectId);
+            } else {
+                showSerpView(true);
+            }
+        });
+
+        // 6. Lightbox Logic
+        const lbOverlay = document.getElementById('lightbox-overlay');
+        const lbImg = document.getElementById('lightbox-img');
+
+        window.openLightbox = function (src, caption) {
+            lbImg.src = src;
+            lbOverlay.querySelector('.lb-caption').textContent = caption || '';
+            lbOverlay.style.display = 'flex';
+            document.body.style.overflow = 'hidden';
+        };
+
+        window.closeLightbox = function () {
+            lbOverlay.style.display = 'none';
+            document.body.style.overflow = '';
+            currentLightboxContext = null;
+        };
+
+        lbOverlay.addEventListener('click', function (e) {
+            if (e.target === lbOverlay) window.closeLightbox();
+        });
+
+        window.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape') {
+                if (kpWrapper.style.display === 'flex') closeKP();
+                if (lbOverlay.style.display === 'flex') window.closeLightbox();
+            }
+        });
     });
-});
+})();
